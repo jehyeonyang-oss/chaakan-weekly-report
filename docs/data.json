@@ -115,7 +115,7 @@
           },
           "revenue": 0,
           "purchases": 0,
-          "revenue_window": "2026-11-24~2026-11-29",
+          "revenue_window": "2026-11-24~2026-11-30",
           "source": "live"
         },
         {
@@ -520,7 +520,7 @@
           },
           "revenue": 0,
           "purchases": 0,
-          "revenue_window": "2026-11-20~2026-11-29",
+          "revenue_window": "2026-11-20~2026-11-30",
           "source": "live"
         },
         {
@@ -1323,7 +1323,7 @@
           },
           "revenue": 60720,
           "purchases": 1,
-          "revenue_window": "2026-11-24~2026-11-29",
+          "revenue_window": "2026-11-24~2026-11-30",
           "source": "live"
         },
         {
@@ -1500,7 +1500,7 @@
           },
           "revenue": 381506,
           "purchases": 6,
-          "revenue_window": "2026-11-27~2026-11-29",
+          "revenue_window": "2026-11-27~2026-11-30",
           "source": "live"
         },
         {
@@ -1612,7 +1612,7 @@
           },
           "revenue": 111840,
           "purchases": 2,
-          "revenue_window": "2026-11-25~2026-11-29",
+          "revenue_window": "2026-11-25~2026-11-30",
           "source": "live"
         },
         {
@@ -1830,7 +1830,7 @@
           },
           "revenue": null,
           "purchases": null,
-          "revenue_window": "2026-11-16~2026-11-29",
+          "revenue_window": "2026-11-16~2026-11-30",
           "source": "live"
         },
         {
@@ -2939,20 +2939,20 @@
           "exp_ss": null,
           "upload": "2026-11-01",
           "post_url": "https://www.instagram.com/reel/DfKbhTrBOvt/",
-          "measured": "2026-11-29",
-          "views": 2715.0,
+          "measured": "2026-11-30",
+          "views": 2718.0,
           "likes": 21.0,
           "comments": 0.0,
           "shares": 11.0,
           "saves": 7.0,
           "windows": {
             "latest": {
-              "views": 2715.0,
+              "views": 2718.0,
               "likes": 21.0,
               "comments": 0.0,
               "shares": 11.0,
               "saves": 7.0,
-              "at": "2026-11-29T00:12:31+09:00"
+              "at": "2026-11-30T00:12:31+09:00"
             },
             "48h": {
               "views": 2343.0,
@@ -9155,8 +9155,8 @@
       "source_url": "https://chaakan-creator-hub.web.app/",
       "source_state": "ok",
       "source_message": "",
-      "source_at": "2026-11-29T22:12:41+09:00",
-      "fetched_at": "2026-11-29T14:57:18.182Z",
+      "source_at": "2026-11-30T00:12:31+09:00",
+      "fetched_at": "2026-11-29T15:13:18.831Z",
       "cost_basis": "marketing_source"
     },
     {
@@ -10544,6 +10544,6 @@
       "targets": {}
     }
   ],
-  "revision": "5b8abd649456ddfd",
-  "updated_at": "2026-11-30T00:01:15+09:00"
+  "revision": "0503a147963c0eb2",
+  "updated_at": "2026-11-30T00:13:15+09:00"
 }
