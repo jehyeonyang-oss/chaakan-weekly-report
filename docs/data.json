@@ -1469,7 +1469,19 @@
               "collectionDelaySeconds": 22168,
               "viewsStatus": "reference_missing"
             },
-            "48h": null,
+            "48h": {
+              "views": null,
+              "likes": null,
+              "comments": 5.0,
+              "shares": null,
+              "saves": null,
+              "at": 1795950919075,
+              "viewsAt": null,
+              "metricStatus": {},
+              "isLate": false,
+              "collectionDelaySeconds": 2665,
+              "viewsStatus": "reference_missing"
+            },
             "7d": null,
             "14d": null,
             "latest": {
@@ -1478,11 +1490,11 @@
               "comments": 5.0,
               "shares": null,
               "saves": null,
-              "at": 1795884022078,
+              "at": 1795950919075,
               "viewsAt": null,
               "metricStatus": {},
-              "isLate": true,
-              "collectionDelaySeconds": 22168,
+              "isLate": false,
+              "collectionDelaySeconds": 2665,
               "viewsStatus": "reference_missing"
             }
           },
@@ -10532,6 +10544,6 @@
       "targets": {}
     }
   ],
-  "revision": "58f425cdaf079f0d",
-  "updated_at": "2026-11-29T20:29:15+09:00"
+  "revision": "58597512f5caadec",
+  "updated_at": "2026-11-29T20:43:15+09:00"
 }
