@@ -2347,20 +2347,20 @@
           "exp_ss": null,
           "upload": "2026-11-15",
           "post_url": "https://www.instagram.com/reel/DfwmeeJhe2v/",
-          "measured": "2026-11-28",
-          "views": 1673.0,
+          "measured": "2026-11-29",
+          "views": 1675.0,
           "likes": 15.0,
           "comments": 0.0,
           "shares": 10.0,
           "saves": 10.0,
           "windows": {
             "latest": {
-              "views": 1673.0,
+              "views": 1675.0,
               "likes": 15.0,
               "comments": 0.0,
               "shares": 10.0,
               "saves": 10.0,
-              "at": "2026-11-28T19:57:31+09:00"
+              "at": "2026-11-29T19:57:31+09:00"
             },
             "48h": {
               "views": 1628.0,
@@ -2811,20 +2811,20 @@
           "exp_ss": null,
           "upload": "2026-11-05",
           "post_url": "https://www.instagram.com/reel/DfW4zlfTyOA/",
-          "measured": "2026-11-28",
-          "views": 1672.0,
+          "measured": "2026-11-29",
+          "views": 1674.0,
           "likes": 13.0,
           "comments": 5.0,
           "shares": 6.0,
           "saves": 10.0,
           "windows": {
             "latest": {
-              "views": 1672.0,
+              "views": 1674.0,
               "likes": 13.0,
               "comments": 5.0,
               "shares": 6.0,
               "saves": 10.0,
-              "at": "2026-11-28T20:12:32+09:00"
+              "at": "2026-11-29T20:12:31+09:00"
             },
             "48h": {
               "views": 1463.0,
@@ -9143,8 +9143,8 @@
       "source_url": "https://chaakan-creator-hub.web.app/",
       "source_state": "ok",
       "source_message": "",
-      "source_at": "2026-11-29T19:12:31+09:00",
-      "fetched_at": "2026-11-29T10:57:18.201Z",
+      "source_at": "2026-11-29T20:12:31+09:00",
+      "fetched_at": "2026-11-29T11:13:18.404Z",
       "cost_basis": "marketing_source"
     },
     {
@@ -10532,6 +10532,6 @@
       "targets": {}
     }
   ],
-  "revision": "25634809f384356f",
-  "updated_at": "2026-11-29T19:57:15+09:00"
+  "revision": "caebb03e82163c71",
+  "updated_at": "2026-11-29T20:13:15+09:00"
 }
