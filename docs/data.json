@@ -635,12 +635,12 @@
           "planned_upload": null,
           "upload": "2026-11-12",
           "post_url": "https://www.instagram.com/reel/DfoiaXDRSSD/",
-          "measured": "2026-11-26",
-          "views": 49000.0,
-          "likes": 270.0,
-          "comments": 54.0,
-          "shares": 322.0,
-          "saves": 419.0,
+          "measured": "2026-11-29",
+          "views": 63000.0,
+          "likes": 294.0,
+          "comments": 62.0,
+          "shares": 389.0,
+          "saves": 424.0,
           "windows": {
             "24h": null,
             "48h": {
@@ -683,16 +683,16 @@
               "viewsStatus": null
             },
             "latest": {
-              "views": 49000.0,
-              "likes": 270.0,
-              "comments": 54.0,
-              "shares": 322.0,
-              "saves": 419.0,
-              "at": 1795680925142,
-              "viewsAt": null,
+              "views": 63000.0,
+              "likes": 294.0,
+              "comments": 62.0,
+              "shares": 389.0,
+              "saves": 424.0,
+              "at": 1795958119162,
+              "viewsAt": 1795958158537,
               "metricStatus": {},
-              "isLate": false,
-              "collectionDelaySeconds": 2231,
+              "isLate": true,
+              "collectionDelaySeconds": 4519,
               "viewsStatus": null
             }
           },
@@ -10544,6 +10544,6 @@
       "targets": {}
     }
   ],
-  "revision": "23695e3bfd443548",
-  "updated_at": "2026-11-29T22:37:15+09:00"
+  "revision": "28600f952c5afccc",
+  "updated_at": "2026-11-29T22:43:15+09:00"
 }
