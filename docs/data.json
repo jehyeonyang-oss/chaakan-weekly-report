@@ -2695,20 +2695,20 @@
           "exp_ss": null,
           "upload": "2026-11-08",
           "post_url": "https://www.instagram.com/reel/DfeRRbnBNxi/",
-          "measured": "2026-11-28",
-          "views": 1509.0,
+          "measured": "2026-11-29",
+          "views": 1516.0,
           "likes": 11.0,
           "comments": 0.0,
           "shares": 5.0,
           "saves": 6.0,
           "windows": {
             "latest": {
-              "views": 1509.0,
+              "views": 1516.0,
               "likes": 11.0,
               "comments": 0.0,
               "shares": 5.0,
               "saves": 6.0,
-              "at": "2026-11-28T17:12:31+09:00"
+              "at": "2026-11-29T17:12:31+09:00"
             },
             "48h": {
               "views": 1337.0,
@@ -9143,8 +9143,8 @@
       "source_url": "https://chaakan-creator-hub.web.app/",
       "source_state": "ok",
       "source_message": "",
-      "source_at": "2026-11-29T16:42:33+09:00",
-      "fetched_at": "2026-11-29T08:01:18.612Z",
+      "source_at": "2026-11-29T17:12:31+09:00",
+      "fetched_at": "2026-11-29T08:17:17.533Z",
       "cost_basis": "marketing_source"
     },
     {
@@ -10532,6 +10532,6 @@
       "targets": {}
     }
   ],
-  "revision": "5474ebb597dd8b48",
-  "updated_at": "2026-11-29T17:15:16+09:00"
+  "revision": "2a1321b266014729",
+  "updated_at": "2026-11-29T17:17:14+09:00"
 }
