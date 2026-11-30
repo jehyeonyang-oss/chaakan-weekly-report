@@ -1518,7 +1518,7 @@
           "free": false,
           "price": null,
           "fee_label": "50만 + 2차 5만(1개월) · 광고코드 포함 · VAT 별도",
-          "content_cost": null,
+          "content_cost": 565820.0,
           "avg": null,
           "exp_ss": null,
           "shoot": null,
@@ -1526,13 +1526,43 @@
           "planned_upload": null,
           "upload": "2026-11-27",
           "post_url": "https://www.instagram.com/reel/DgPn5sJJ5r6/",
-          "measured": null,
+          "measured": "2026-11-30",
           "views": null,
-          "likes": null,
-          "comments": null,
-          "shares": null,
-          "saves": null,
-          "windows": {},
+          "likes": 21.0,
+          "comments": 11.0,
+          "shares": 18.0,
+          "saves": 38.0,
+          "windows": {
+            "24h": null,
+            "48h": {
+              "views": null,
+              "likes": 21.0,
+              "comments": 11.0,
+              "shares": 18.0,
+              "saves": 38.0,
+              "at": 1796012418992,
+              "viewsAt": null,
+              "metricStatus": {},
+              "isLate": true,
+              "collectionDelaySeconds": 59023,
+              "viewsStatus": "reference_missing"
+            },
+            "7d": null,
+            "14d": null,
+            "latest": {
+              "views": null,
+              "likes": 21.0,
+              "comments": 11.0,
+              "shares": 18.0,
+              "saves": 38.0,
+              "at": 1796012418992,
+              "viewsAt": null,
+              "metricStatus": {},
+              "isLate": true,
+              "collectionDelaySeconds": 59023,
+              "viewsStatus": "reference_missing"
+            }
+          },
           "revenue": null,
           "purchases": null,
           "revenue_window": null,
@@ -10544,6 +10574,6 @@
       "targets": {}
     }
   ],
-  "revision": "15b177162d41aa42",
-  "updated_at": "2026-11-30T13:33:16+09:00"
+  "revision": "575d540f68bd2ba2",
+  "updated_at": "2026-11-30T13:43:15+09:00"
 }
