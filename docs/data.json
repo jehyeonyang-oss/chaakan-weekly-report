@@ -9183,7 +9183,7 @@
       "source_state": "ok",
       "source_message": "",
       "source_at": "2026-11-30T10:12:36+09:00",
-      "fetched_at": "2026-11-30T07:47:19.738Z",
+      "fetched_at": "2026-11-30T08:03:18.908Z",
       "cost_basis": "marketing_source"
     },
     {
@@ -10571,6 +10571,6 @@
       "targets": {}
     }
   ],
-  "revision": "9a076da643ead273",
-  "updated_at": "2026-11-30T16:49:16+09:00"
+  "revision": "b69ebc7cc4c5d01f",
+  "updated_at": "2026-11-30T17:03:15+09:00"
 }
