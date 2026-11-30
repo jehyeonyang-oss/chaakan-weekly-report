@@ -1563,9 +1563,9 @@
               "viewsStatus": "reference_missing"
             }
           },
-          "revenue": null,
-          "purchases": null,
-          "revenue_window": null,
+          "revenue": 0,
+          "purchases": 0,
+          "revenue_window": "2026-11-27~2026-11-30",
           "source": "live"
         },
         {
@@ -10574,6 +10574,6 @@
       "targets": {}
     }
   ],
-  "revision": "42807434ea92137f",
-  "updated_at": "2026-11-30T14:37:15+09:00"
+  "revision": "973e464afa11b3f7",
+  "updated_at": "2026-11-30T14:43:15+09:00"
 }
