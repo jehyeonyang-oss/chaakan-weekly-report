@@ -1498,8 +1498,8 @@
               "viewsStatus": "reference_missing"
             }
           },
-          "revenue": 442226,
-          "purchases": 7,
+          "revenue": 355026,
+          "purchases": 6,
           "revenue_window": "2026-11-27~2026-11-30",
           "source": "live"
         },
@@ -1891,8 +1891,8 @@
               "viewsStatus": "reference_missing"
             }
           },
-          "revenue": null,
-          "purchases": null,
+          "revenue": 0,
+          "purchases": 0,
           "revenue_window": "2026-11-16~2026-11-30",
           "source": "live"
         },
@@ -10607,6 +10607,6 @@
       "targets": {}
     }
   ],
-  "revision": "fd0b37c86312fa54",
-  "updated_at": "2026-11-30T18:39:16+09:00"
+  "revision": "cca7256693a09af1",
+  "updated_at": "2026-11-30T18:43:16+09:00"
 }
