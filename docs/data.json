@@ -1862,7 +1862,19 @@
               "collectionDelaySeconds": 84377,
               "viewsStatus": "reference_missing"
             },
-            "48h": null,
+            "48h": {
+              "views": null,
+              "likes": null,
+              "comments": 97.0,
+              "shares": 24.0,
+              "saves": 44.0,
+              "at": 1796026819414,
+              "viewsAt": null,
+              "metricStatus": {},
+              "isLate": false,
+              "collectionDelaySeconds": 70,
+              "viewsStatus": "reference_missing"
+            },
             "7d": null,
             "14d": null,
             "latest": {
@@ -1871,11 +1883,11 @@
               "comments": 97.0,
               "shares": 24.0,
               "saves": 44.0,
-              "at": 1796024726598,
+              "at": 1796026819414,
               "viewsAt": null,
               "metricStatus": {},
-              "isLate": true,
-              "collectionDelaySeconds": 84377,
+              "isLate": false,
+              "collectionDelaySeconds": 70,
               "viewsStatus": "reference_missing"
             }
           },
@@ -10595,6 +10607,6 @@
       "targets": {}
     }
   ],
-  "revision": "1d92c720dd11ba07",
-  "updated_at": "2026-11-30T17:35:16+09:00"
+  "revision": "f1fccf8ab5130ccb",
+  "updated_at": "2026-11-30T17:43:16+09:00"
 }
