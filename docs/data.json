@@ -1988,7 +1988,7 @@
           "free": false,
           "price": null,
           "fee_label": "10만 (세전) + PA 코드",
-          "content_cost": null,
+          "content_cost": 121560.0,
           "avg": null,
           "exp_ss": null,
           "shoot": null,
@@ -2002,10 +2002,16 @@
           "comments": null,
           "shares": null,
           "saves": null,
-          "windows": {},
-          "revenue": null,
-          "purchases": null,
-          "revenue_window": null,
+          "windows": {
+            "24h": null,
+            "48h": null,
+            "7d": null,
+            "14d": null,
+            "latest": null
+          },
+          "revenue": 0,
+          "purchases": 0,
+          "revenue_window": "2026-11-30~2026-12-01",
           "source": "live"
         },
         {
@@ -10786,6 +10792,6 @@
       "targets": {}
     }
   ],
-  "revision": "97ea10a8cb9a8b84",
-  "updated_at": "2026-12-01T18:07:15+09:00"
+  "revision": "6b504e2fd2713d08",
+  "updated_at": "2026-12-01T18:13:15+09:00"
 }
