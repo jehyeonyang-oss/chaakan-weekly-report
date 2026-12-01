@@ -2009,6 +2009,47 @@
           "source": "live"
         },
         {
+          "key": "live:contact_20261020_EyuApkmTf6kZ552oHAJh",
+          "id": "2heeeeeedung",
+          "name": "희듕",
+          "url": "https://www.instagram.com/2heeeeeedung/",
+          "who": "양제현",
+          "campaign": "키높이",
+          "country": "한국",
+          "channel": "인스타그램",
+          "group": "한국",
+          "status": "게시완료",
+          "stage": "⑦",
+          "free": false,
+          "price": null,
+          "fee_label": "25만 · PA 3개월 포함",
+          "content_cost": 262160.0,
+          "avg": null,
+          "exp_ss": null,
+          "shoot": null,
+          "store": "",
+          "planned_upload": null,
+          "upload": "2026-11-26",
+          "post_url": "https://www.instagram.com/reel/DgNAK0zy5ze/",
+          "measured": null,
+          "views": null,
+          "likes": null,
+          "comments": null,
+          "shares": null,
+          "saves": null,
+          "windows": {
+            "24h": null,
+            "48h": null,
+            "7d": null,
+            "14d": null,
+            "latest": null
+          },
+          "revenue": null,
+          "purchases": null,
+          "revenue_window": null,
+          "source": "live"
+        },
+        {
           "key": "contact:키높이:iffyssi",
           "id": "iffyssi",
           "url": "https://www.instagram.com/iffyssi/",
@@ -2225,33 +2266,6 @@
           "source": "live"
         },
         {
-          "key": "contact:키높이:2heeeeeedung",
-          "id": "2heeeeeedung",
-          "url": "https://www.instagram.com/2heeeeeedung/",
-          "who": "양제현",
-          "campaign": "키높이",
-          "country": "한국",
-          "channel": "인스타그램",
-          "group": "한국",
-          "status": "컨택 중",
-          "stage": "②",
-          "free": false,
-          "price": null,
-          "avg": null,
-          "exp_ss": null,
-          "shoot": null,
-          "store": "",
-          "upload": null,
-          "post_url": "",
-          "measured": null,
-          "views": null,
-          "likes": null,
-          "comments": null,
-          "shares": null,
-          "saves": null,
-          "source": "live"
-        },
-        {
           "key": "contact:26FW:pre2entt",
           "id": "pre2entt",
           "url": "https://www.instagram.com/pre2entt/",
@@ -2391,7 +2405,7 @@
       "targets": {},
       "store_ads": [],
       "source_url": "https://jehyeonyang-oss.github.io/chaakan-creator-guide/edit-status/",
-      "source_at": "2026-12-01T08:06:39.039643+00:00",
+      "source_at": "2026-12-01T08:08:34.061190+00:00",
       "source_state": "ok"
     },
     {
@@ -10748,6 +10762,6 @@
       "targets": {}
     }
   ],
-  "revision": "96dbdce15c20fa32",
-  "updated_at": "2026-12-01T17:11:15+09:00"
+  "revision": "40aea9d9cfcdefbf",
+  "updated_at": "2026-12-01T17:13:17+09:00"
 }
