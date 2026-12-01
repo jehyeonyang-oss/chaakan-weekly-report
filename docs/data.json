@@ -1498,8 +1498,8 @@
               "viewsStatus": "reference_missing"
             }
           },
-          "revenue": 442666,
-          "purchases": 8,
+          "revenue": 529866,
+          "purchases": 9,
           "revenue_window": "2026-11-27~2026-12-01",
           "source": "live"
         },
@@ -2031,22 +2031,46 @@
           "planned_upload": null,
           "upload": "2026-11-26",
           "post_url": "https://www.instagram.com/reel/DgNAK0zy5ze/",
-          "measured": null,
-          "views": null,
+          "measured": "2026-12-01",
+          "views": 17000.0,
           "likes": null,
-          "comments": null,
+          "comments": 207.0,
           "shares": null,
-          "saves": null,
+          "saves": 120.0,
           "windows": {
             "24h": null,
-            "48h": null,
+            "48h": {
+              "views": 17000.0,
+              "likes": null,
+              "comments": 207.0,
+              "shares": null,
+              "saves": 120.0,
+              "at": 1796112919896,
+              "viewsAt": 1796112943947,
+              "metricStatus": {},
+              "isLate": true,
+              "collectionDelaySeconds": 247464,
+              "viewsStatus": null
+            },
             "7d": null,
             "14d": null,
-            "latest": null
+            "latest": {
+              "views": 17000.0,
+              "likes": null,
+              "comments": 207.0,
+              "shares": null,
+              "saves": 120.0,
+              "at": 1796112919896,
+              "viewsAt": 1796112943947,
+              "metricStatus": {},
+              "isLate": true,
+              "collectionDelaySeconds": 247464,
+              "viewsStatus": null
+            }
           },
-          "revenue": null,
-          "purchases": null,
-          "revenue_window": null,
+          "revenue": 55820,
+          "purchases": 1,
+          "revenue_window": "2026-11-26~2026-12-01",
           "source": "live"
         },
         {
@@ -10762,6 +10786,6 @@
       "targets": {}
     }
   ],
-  "revision": "76d56cb0083b4eff",
-  "updated_at": "2026-12-01T17:35:15+09:00"
+  "revision": "f810b32b2f9577b4",
+  "updated_at": "2026-12-01T17:43:16+09:00"
 }
