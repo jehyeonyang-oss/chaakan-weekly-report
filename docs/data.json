@@ -2142,7 +2142,7 @@
           "free": false,
           "price": null,
           "fee_label": "15만 · 자동DM 포함",
-          "content_cost": null,
+          "content_cost": 165596.0,
           "avg": null,
           "exp_ss": null,
           "shoot": null,
@@ -2156,7 +2156,13 @@
           "comments": null,
           "shares": null,
           "saves": null,
-          "windows": {},
+          "windows": {
+            "24h": null,
+            "48h": null,
+            "7d": null,
+            "14d": null,
+            "latest": null
+          },
           "revenue": null,
           "purchases": null,
           "revenue_window": null,
@@ -10875,6 +10881,6 @@
       "targets": {}
     }
   ],
-  "revision": "0c083a938bdd5762",
-  "updated_at": "2026-12-02T11:59:15+09:00"
+  "revision": "ee16a5881cbdcf9a",
+  "updated_at": "2026-12-02T12:13:15+09:00"
 }
