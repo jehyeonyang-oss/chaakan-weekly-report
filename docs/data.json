@@ -2153,11 +2153,11 @@
           "planned_upload": null,
           "upload": "2026-11-26",
           "post_url": "https://www.instagram.com/reel/DgNAK0zy5ze/",
-          "measured": "2026-12-01",
-          "views": 17000.0,
-          "likes": null,
-          "comments": 207.0,
-          "shares": null,
+          "measured": "2026-12-02",
+          "views": 18409.0,
+          "likes": 181.0,
+          "comments": 204.0,
+          "shares": 133.0,
           "saves": 120.0,
           "windows": {
             "24h": null,
@@ -2177,16 +2177,16 @@
             "7d": null,
             "14d": null,
             "latest": {
-              "views": 17000.0,
-              "likes": null,
-              "comments": 207.0,
-              "shares": null,
+              "views": 18409.0,
+              "likes": 181.0,
+              "comments": 204.0,
+              "shares": 133.0,
               "saves": 120.0,
-              "at": 1796112919896,
-              "viewsAt": 1796112943947,
+              "at": 1796167020000,
+              "viewsAt": 1796167020000,
               "metricStatus": {},
-              "isLate": true,
-              "collectionDelaySeconds": 247464,
+              "isLate": false,
+              "collectionDelaySeconds": null,
               "viewsStatus": null
             }
           },
@@ -10961,6 +10961,6 @@
       "targets": {}
     }
   ],
-  "revision": "5a4af9008783b0bb",
-  "updated_at": "2026-12-02T20:37:15+09:00"
+  "revision": "4d3d14f81efd068d",
+  "updated_at": "2026-12-02T20:43:15+09:00"
 }
