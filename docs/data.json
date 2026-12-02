@@ -2218,8 +2218,8 @@
           "planned_upload": null,
           "upload": "2026-12-01",
           "post_url": "https://www.instagram.com/reel/DgZ_JxbI7M8/",
-          "measured": null,
-          "views": null,
+          "measured": "2026-12-02",
+          "views": 8104.0,
           "likes": null,
           "comments": null,
           "shares": null,
@@ -2229,7 +2229,19 @@
             "48h": null,
             "7d": null,
             "14d": null,
-            "latest": null
+            "latest": {
+              "views": 8104.0,
+              "likes": null,
+              "comments": null,
+              "shares": null,
+              "saves": null,
+              "at": 1796198790320,
+              "viewsAt": null,
+              "metricStatus": {},
+              "isLate": false,
+              "collectionDelaySeconds": null,
+              "viewsStatus": null
+            }
           },
           "revenue": 0,
           "purchases": 0,
@@ -2592,7 +2604,7 @@
       "targets": {},
       "store_ads": [],
       "source_url": "https://jehyeonyang-oss.github.io/chaakan-creator-guide/edit-status/",
-      "source_at": "2026-12-02T08:11:40.456327+00:00",
+      "source_at": "2026-12-02T08:13:42.247109+00:00",
       "source_state": "ok"
     },
     {
@@ -2971,20 +2983,20 @@
           "exp_ss": null,
           "upload": "2026-11-08",
           "post_url": "https://www.instagram.com/reel/DfeRRbnBNxi/",
-          "measured": "2026-12-01",
-          "views": 1533.0,
+          "measured": "2026-12-02",
+          "views": 1540.0,
           "likes": 11.0,
           "comments": 0.0,
           "shares": 5.0,
           "saves": 6.0,
           "windows": {
             "latest": {
-              "views": 1533.0,
+              "views": 1540.0,
               "likes": 11.0,
               "comments": 0.0,
               "shares": 5.0,
               "saves": 6.0,
-              "at": "2026-12-01T17:12:31+09:00"
+              "at": "2026-12-02T17:12:31+09:00"
             },
             "48h": {
               "views": 1337.0,
@@ -9419,8 +9431,8 @@
       "source_url": "https://chaakan-creator-hub.web.app/",
       "source_state": "ok",
       "source_message": "",
-      "source_at": "2026-12-02T10:27:34+09:00",
-      "fetched_at": "2026-12-02T08:03:23.208Z",
+      "source_at": "2026-12-02T17:12:31+09:00",
+      "fetched_at": "2026-12-02T08:19:19.652Z",
       "cost_basis": "marketing_source"
     },
     {
@@ -10949,6 +10961,6 @@
       "targets": {}
     }
   ],
-  "revision": "80252823493cbd34",
-  "updated_at": "2026-12-02T17:15:16+09:00"
+  "revision": "2433ddb8db781b7b",
+  "updated_at": "2026-12-02T17:19:16+09:00"
 }
