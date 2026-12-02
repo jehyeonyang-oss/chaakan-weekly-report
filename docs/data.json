@@ -372,7 +372,7 @@
           "free": false,
           "price": null,
           "fee_label": "10만 (파라·무비 2건 합산, 2차 포함)",
-          "content_cost": 115820.0,
+          "content_cost": null,
           "avg": null,
           "exp_ss": null,
           "shoot": null,
@@ -473,7 +473,7 @@
           "free": false,
           "price": null,
           "fee_label": "20만 + 2차 10만(추후 진행 시)",
-          "content_cost": 200000,
+          "content_cost": null,
           "avg": null,
           "exp_ss": null,
           "shoot": null,
@@ -1843,16 +1843,72 @@
           "planned_upload": null,
           "upload": "2026-11-16",
           "post_url": "https://www.instagram.com/reel/DfzIv-BuqWE/",
-          "measured": null,
-          "views": null,
+          "measured": "2026-12-02",
+          "views": 21000.0,
           "likes": null,
-          "comments": null,
-          "shares": null,
-          "saves": null,
-          "windows": {},
-          "revenue": null,
-          "purchases": null,
-          "revenue_window": null,
+          "comments": 247.0,
+          "shares": 71.0,
+          "saves": 91.0,
+          "windows": {
+            "24h": null,
+            "48h": {
+              "views": 18000.0,
+              "likes": null,
+              "comments": null,
+              "shares": null,
+              "saves": null,
+              "at": 1795162880822,
+              "viewsAt": null,
+              "metricStatus": {},
+              "isLate": true,
+              "collectionDelaySeconds": 165342.822,
+              "viewsStatus": null
+            },
+            "7d": {
+              "views": 19000.0,
+              "likes": null,
+              "comments": 223.0,
+              "shares": 68.0,
+              "saves": 86.0,
+              "at": 1795429829728,
+              "viewsAt": null,
+              "metricStatus": {},
+              "isLate": false,
+              "collectionDelaySeconds": 291,
+              "viewsStatus": null
+            },
+            "14d": {
+              "views": 21000.0,
+              "likes": null,
+              "comments": 247.0,
+              "shares": 70.0,
+              "saves": 91.0,
+              "at": 1796035519164,
+              "viewsAt": 1796035578251,
+              "metricStatus": {},
+              "isLate": false,
+              "collectionDelaySeconds": 1181,
+              "viewsStatus": null
+            },
+            "latest": {
+              "views": 21000.0,
+              "likes": null,
+              "comments": 247.0,
+              "shares": 71.0,
+              "saves": 91.0,
+              "at": 1796175459190,
+              "viewsAt": 1796035578251,
+              "metricStatus": {
+                "likes": "hidden"
+              },
+              "isLate": false,
+              "collectionDelaySeconds": null,
+              "viewsStatus": null
+            }
+          },
+          "revenue": 0,
+          "purchases": 0,
+          "revenue_window": "2026-11-16~2026-11-30",
           "source": "live"
         },
         {
@@ -1870,7 +1926,7 @@
           "free": true,
           "price": null,
           "fee_label": "무가 (택배깡 편 제품제공에 포함)",
-          "content_cost": 0,
+          "content_cost": 0.0,
           "avg": null,
           "exp_ss": null,
           "shoot": null,
@@ -1927,9 +1983,9 @@
               "viewsStatus": "reference_missing"
             }
           },
-          "revenue": 0,
-          "purchases": 0,
-          "revenue_window": "2026-11-16~2026-11-30",
+          "revenue": null,
+          "purchases": null,
+          "revenue_window": null,
           "source": "live"
         },
         {
@@ -1947,7 +2003,7 @@
           "free": false,
           "price": 300000.0,
           "fee_label": "30만",
-          "content_cost": 300000,
+          "content_cost": null,
           "avg": null,
           "exp_ss": null,
           "shoot": null,
@@ -10893,6 +10949,6 @@
       "targets": {}
     }
   ],
-  "revision": "61cc10e6d621232f",
-  "updated_at": "2026-12-02T14:39:15+09:00"
+  "revision": "6a60d2f40f4e3d0f",
+  "updated_at": "2026-12-02T14:41:15+09:00"
 }
