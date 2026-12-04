@@ -2269,7 +2269,7 @@
           "free": false,
           "price": null,
           "fee_label": "10만 (세전) · PA·자동DM·2차 1개월",
-          "content_cost": null,
+          "content_cost": 115596.0,
           "avg": null,
           "exp_ss": null,
           "shoot": null,
@@ -2277,13 +2277,31 @@
           "planned_upload": null,
           "upload": "2026-12-03",
           "post_url": "https://www.instagram.com/reel/Dge6MtGPNEM/",
-          "measured": null,
-          "views": null,
+          "measured": "2026-12-04",
+          "views": 3510.0,
           "likes": null,
           "comments": null,
           "shares": null,
           "saves": null,
-          "windows": {},
+          "windows": {
+            "24h": null,
+            "48h": null,
+            "7d": null,
+            "14d": null,
+            "latest": {
+              "views": 3510.0,
+              "likes": null,
+              "comments": null,
+              "shares": null,
+              "saves": null,
+              "at": 1796353499965,
+              "viewsAt": null,
+              "metricStatus": {},
+              "isLate": false,
+              "collectionDelaySeconds": null,
+              "viewsStatus": null
+            }
+          },
           "revenue": null,
           "purchases": null,
           "revenue_window": null,
@@ -11128,6 +11146,6 @@
       "targets": {}
     }
   ],
-  "revision": "5f7fa48b3fa15a23",
-  "updated_at": "2026-12-04T12:09:16+09:00"
+  "revision": "66b0e3f72c290b9e",
+  "updated_at": "2026-12-04T12:13:16+09:00"
 }
