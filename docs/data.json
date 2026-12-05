@@ -2870,7 +2870,7 @@
           "exp_ss": null,
           "upload": "2026-11-12",
           "post_url": "https://www.instagram.com/reel/Dfo8CDwyzY8/",
-          "measured": "2026-12-04",
+          "measured": "2026-12-05",
           "views": 1671.0,
           "likes": 15.0,
           "comments": 0.0,
@@ -2883,7 +2883,7 @@
               "comments": 0.0,
               "shares": 11.0,
               "saves": 8.0,
-              "at": "2026-12-04T20:27:32+09:00"
+              "at": "2026-12-05T20:27:31+09:00"
             },
             "48h": {
               "views": 1516.0,
@@ -9694,8 +9694,8 @@
       "source_url": "https://chaakan-creator-hub.web.app/",
       "source_state": "ok",
       "source_message": "",
-      "source_at": "2026-12-05T19:57:32+09:00",
-      "fetched_at": "2026-12-05T11:15:17.811Z",
+      "source_at": "2026-12-05T20:27:31+09:00",
+      "fetched_at": "2026-12-05T11:31:18.253Z",
       "cost_basis": "marketing_source"
     },
     {
@@ -11224,6 +11224,6 @@
       "targets": {}
     }
   ],
-  "revision": "45a41aed38e651fc",
-  "updated_at": "2026-12-05T20:15:15+09:00"
+  "revision": "cbfdd4477ebd1628",
+  "updated_at": "2026-12-05T20:31:15+09:00"
 }
