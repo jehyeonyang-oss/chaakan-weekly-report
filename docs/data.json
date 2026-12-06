@@ -9730,7 +9730,7 @@
       "source_state": "ok",
       "source_message": "",
       "source_at": "2026-12-07T00:12:35+09:00",
-      "fetched_at": "2026-12-06T20:35:16.701Z",
+      "fetched_at": "2026-12-06T20:51:16.832Z",
       "cost_basis": "marketing_source"
     },
     {
@@ -11259,6 +11259,6 @@
       "targets": {}
     }
   ],
-  "revision": "95c2d684deb27300",
-  "updated_at": "2026-12-07T05:35:14+09:00"
+  "revision": "0a0c268ce41a1110",
+  "updated_at": "2026-12-07T05:51:14+09:00"
 }
