@@ -190,8 +190,8 @@
               "viewsStatus": null
             }
           },
-          "revenue": 0,
-          "purchases": 0,
+          "revenue": 50920,
+          "purchases": 1,
           "revenue_window": "2026-12-01~2026-12-07",
           "source": "live"
         },
@@ -2196,12 +2196,12 @@
           "planned_upload": null,
           "upload": "2026-11-30",
           "post_url": "https://www.instagram.com/reel/DgXFB1tyZ8q/",
-          "measured": "2026-12-04",
-          "views": 23000.0,
-          "likes": 105.0,
-          "comments": 13.0,
-          "shares": 160.0,
-          "saves": 122.0,
+          "measured": "2026-12-07",
+          "views": 27000.0,
+          "likes": 123.0,
+          "comments": 22.0,
+          "shares": 176.0,
+          "saves": 140.0,
           "windows": {
             "24h": {
               "views": 16000.0,
@@ -2229,19 +2229,31 @@
               "collectionDelaySeconds": 157209,
               "viewsStatus": null
             },
-            "7d": null,
+            "7d": {
+              "views": 27000.0,
+              "likes": 123.0,
+              "comments": 22.0,
+              "shares": 176.0,
+              "saves": 140.0,
+              "at": 1796635822230,
+              "viewsAt": 1796635847258,
+              "metricStatus": {},
+              "isLate": false,
+              "collectionDelaySeconds": 275,
+              "viewsStatus": null
+            },
             "14d": null,
             "latest": {
-              "views": 23000.0,
-              "likes": 105.0,
-              "comments": 13.0,
-              "shares": 160.0,
-              "saves": 122.0,
-              "at": 1796360756614,
-              "viewsAt": 1796360781795,
+              "views": 27000.0,
+              "likes": 123.0,
+              "comments": 22.0,
+              "shares": 176.0,
+              "saves": 140.0,
+              "at": 1796635822230,
+              "viewsAt": 1796635847258,
               "metricStatus": {},
-              "isLate": true,
-              "collectionDelaySeconds": 157209,
+              "isLate": false,
+              "collectionDelaySeconds": 275,
               "viewsStatus": null
             }
           },
@@ -2492,8 +2504,8 @@
           "planned_upload": null,
           "upload": "2026-12-06",
           "post_url": "https://www.instagram.com/reel/DgmokA4yCfP/",
-          "measured": null,
-          "views": null,
+          "measured": "2026-12-07",
+          "views": 4327.0,
           "likes": null,
           "comments": null,
           "shares": null,
@@ -2503,7 +2515,19 @@
             "48h": null,
             "7d": null,
             "14d": null,
-            "latest": null
+            "latest": {
+              "views": 4327.0,
+              "likes": null,
+              "comments": null,
+              "shares": null,
+              "saves": null,
+              "at": 1796630760665,
+              "viewsAt": null,
+              "metricStatus": {},
+              "isLate": false,
+              "collectionDelaySeconds": null,
+              "viewsStatus": null
+            }
           },
           "revenue": 0,
           "purchases": 0,
@@ -2570,9 +2594,9 @@
               "viewsStatus": "reference_missing"
             }
           },
-          "revenue": null,
-          "purchases": null,
-          "revenue_window": null,
+          "revenue": 0,
+          "purchases": 0,
+          "revenue_window": "2026-12-05~2026-12-07",
           "source": "live"
         },
         {
@@ -2590,7 +2614,7 @@
           "free": false,
           "price": null,
           "fee_label": "50만 (세전, 2차 활용 6개월 포함) · PA·자동DM",
-          "content_cost": null,
+          "content_cost": 512160.0,
           "avg": null,
           "exp_ss": null,
           "shoot": null,
@@ -2598,16 +2622,46 @@
           "planned_upload": null,
           "upload": "2026-12-05",
           "post_url": "https://www.instagram.com/reel/DgkQ5PQxder/",
-          "measured": null,
-          "views": null,
+          "measured": "2026-12-07",
+          "views": 8177.0,
           "likes": null,
-          "comments": null,
-          "shares": null,
-          "saves": null,
-          "windows": {},
-          "revenue": null,
-          "purchases": null,
-          "revenue_window": null,
+          "comments": 130.0,
+          "shares": 96.0,
+          "saves": 69.0,
+          "windows": {
+            "24h": {
+              "views": 8177.0,
+              "likes": null,
+              "comments": 130.0,
+              "shares": 96.0,
+              "saves": 69.0,
+              "at": 1796631621069,
+              "viewsAt": 1796631645142,
+              "metricStatus": {},
+              "isLate": true,
+              "collectionDelaySeconds": 72046,
+              "viewsStatus": null
+            },
+            "48h": null,
+            "7d": null,
+            "14d": null,
+            "latest": {
+              "views": 8177.0,
+              "likes": null,
+              "comments": 130.0,
+              "shares": 96.0,
+              "saves": 69.0,
+              "at": 1796631621069,
+              "viewsAt": 1796631645142,
+              "metricStatus": {},
+              "isLate": true,
+              "collectionDelaySeconds": 72046,
+              "viewsStatus": null
+            }
+          },
+          "revenue": 0,
+          "purchases": 0,
+          "revenue_window": "2026-12-05~2026-12-07",
           "source": "live"
         },
         {
@@ -2625,7 +2679,7 @@
           "free": true,
           "price": null,
           "fee_label": "무가 (제품) · PA",
-          "content_cost": null,
+          "content_cost": 15596.0,
           "avg": null,
           "exp_ss": null,
           "shoot": null,
@@ -2639,10 +2693,16 @@
           "comments": null,
           "shares": null,
           "saves": null,
-          "windows": {},
-          "revenue": null,
-          "purchases": null,
-          "revenue_window": null,
+          "windows": {
+            "24h": null,
+            "48h": null,
+            "7d": null,
+            "14d": null,
+            "latest": null
+          },
+          "revenue": 0,
+          "purchases": 0,
+          "revenue_window": "2026-12-07~2026-12-07",
           "source": "live"
         },
         {
@@ -11502,6 +11562,6 @@
       "targets": {}
     }
   ],
-  "revision": "67e7d7bced43e444",
-  "updated_at": "2026-12-07T18:39:16+09:00"
+  "revision": "ca7faeda2261e6d2",
+  "updated_at": "2026-12-07T18:53:15+09:00"
 }
