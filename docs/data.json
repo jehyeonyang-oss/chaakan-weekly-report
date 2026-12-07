@@ -2525,7 +2525,7 @@
           "free": false,
           "price": null,
           "fee_label": "15만 (세전) · PA·자동DM",
-          "content_cost": null,
+          "content_cost": 165596.0,
           "avg": null,
           "exp_ss": null,
           "shoot": null,
@@ -2533,13 +2533,43 @@
           "planned_upload": null,
           "upload": "2026-12-05",
           "post_url": "https://www.instagram.com/reel/DgkD5LYTyXw/",
-          "measured": null,
+          "measured": "2026-12-07",
           "views": null,
-          "likes": null,
-          "comments": null,
-          "shares": null,
-          "saves": null,
-          "windows": {},
+          "likes": 59.0,
+          "comments": 57.0,
+          "shares": 45.0,
+          "saves": 96.0,
+          "windows": {
+            "24h": {
+              "views": null,
+              "likes": 59.0,
+              "comments": 57.0,
+              "shares": 45.0,
+              "saves": 96.0,
+              "at": 1796627425187,
+              "viewsAt": null,
+              "metricStatus": {},
+              "isLate": true,
+              "collectionDelaySeconds": 74666,
+              "viewsStatus": "reference_missing"
+            },
+            "48h": null,
+            "7d": null,
+            "14d": null,
+            "latest": {
+              "views": null,
+              "likes": 59.0,
+              "comments": 57.0,
+              "shares": 45.0,
+              "saves": 96.0,
+              "at": 1796627425187,
+              "viewsAt": null,
+              "metricStatus": {},
+              "isLate": true,
+              "collectionDelaySeconds": 74666,
+              "viewsStatus": "reference_missing"
+            }
+          },
           "revenue": null,
           "purchases": null,
           "revenue_window": null,
@@ -11402,6 +11432,6 @@
       "targets": {}
     }
   ],
-  "revision": "9cc98e1c1a1477ea",
-  "updated_at": "2026-12-07T16:31:15+09:00"
+  "revision": "861a5617b060413d",
+  "updated_at": "2026-12-07T16:43:15+09:00"
 }
