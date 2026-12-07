@@ -145,7 +145,7 @@
           "free": false,
           "price": null,
           "fee_label": "50만 (2차 활용 없음 · 12/7 확정)",
-          "content_cost": 726600.0,
+          "content_cost": 526600.0,
           "avg": null,
           "exp_ss": null,
           "shoot": null,
@@ -9838,7 +9838,7 @@
       "source_state": "ok",
       "source_message": "",
       "source_at": "2026-12-07T12:12:35+09:00",
-      "fetched_at": "2026-12-07T06:59:18.760Z",
+      "fetched_at": "2026-12-07T07:15:18.579Z",
       "cost_basis": "marketing_source"
     },
     {
@@ -11367,6 +11367,6 @@
       "targets": {}
     }
   ],
-  "revision": "95cf129e2018fb40",
-  "updated_at": "2026-12-07T16:11:17+09:00"
+  "revision": "7f64ed86be637ad9",
+  "updated_at": "2026-12-07T16:15:15+09:00"
 }
