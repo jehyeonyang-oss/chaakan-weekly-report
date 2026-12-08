@@ -1134,9 +1134,9 @@
             },
             "14d": {
               "views": 7062.0,
-              "likes": null,
+              "likes": 58.0,
               "comments": 44.0,
-              "shares": null,
+              "shares": 9.0,
               "saves": 38.0,
               "at": 1794702318883,
               "viewsAt": null,
@@ -11694,6 +11694,6 @@
       "targets": {}
     }
   ],
-  "revision": "d400c28855a49a94",
-  "updated_at": "2026-12-08T18:07:15+09:00"
+  "revision": "15d265afc7deb24c",
+  "updated_at": "2026-12-08T18:13:15+09:00"
 }
