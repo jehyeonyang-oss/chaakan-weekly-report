@@ -2860,8 +2860,8 @@
           "planned_upload": null,
           "upload": "2026-12-08",
           "post_url": "https://www.instagram.com/reel/Dgr6xxvy4OR/",
-          "measured": null,
-          "views": null,
+          "measured": "2026-12-09",
+          "views": 39000.0,
           "likes": null,
           "comments": null,
           "shares": null,
@@ -2871,7 +2871,19 @@
             "48h": null,
             "7d": null,
             "14d": null,
-            "latest": null
+            "latest": {
+              "views": 39000.0,
+              "likes": null,
+              "comments": null,
+              "shares": null,
+              "saves": null,
+              "at": 1796786932733,
+              "viewsAt": null,
+              "metricStatus": {},
+              "isLate": false,
+              "collectionDelaySeconds": null,
+              "viewsStatus": null
+            }
           },
           "revenue": 0,
           "purchases": 0,
@@ -11884,6 +11896,6 @@
       "targets": {}
     }
   ],
-  "revision": "b4a4b6b26639c452",
-  "updated_at": "2026-12-09T12:35:16+09:00"
+  "revision": "5a3e49e6689176ff",
+  "updated_at": "2026-12-09T12:43:16+09:00"
 }
