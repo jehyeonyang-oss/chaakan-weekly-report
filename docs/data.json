@@ -2852,7 +2852,7 @@
           "free": false,
           "price": null,
           "fee_label": "20만 (세전, PA 포함)",
-          "content_cost": null,
+          "content_cost": 212160.0,
           "avg": null,
           "exp_ss": null,
           "shoot": null,
@@ -2866,10 +2866,16 @@
           "comments": null,
           "shares": null,
           "saves": null,
-          "windows": {},
-          "revenue": null,
-          "purchases": null,
-          "revenue_window": null,
+          "windows": {
+            "24h": null,
+            "48h": null,
+            "7d": null,
+            "14d": null,
+            "latest": null
+          },
+          "revenue": 0,
+          "purchases": 0,
+          "revenue_window": "2026-12-08~2026-12-09",
           "source": "live"
         },
         {
@@ -2887,7 +2893,7 @@
           "free": false,
           "price": null,
           "fee_label": "10만 (세전, PA·2차 1개월 포함)",
-          "content_cost": null,
+          "content_cost": 115596.0,
           "avg": null,
           "exp_ss": null,
           "shoot": null,
@@ -2901,10 +2907,16 @@
           "comments": null,
           "shares": null,
           "saves": null,
-          "windows": {},
-          "revenue": null,
-          "purchases": null,
-          "revenue_window": null,
+          "windows": {
+            "24h": null,
+            "48h": null,
+            "7d": null,
+            "14d": null,
+            "latest": null
+          },
+          "revenue": 0,
+          "purchases": 0,
+          "revenue_window": "2026-12-08~2026-12-09",
           "source": "live"
         },
         {
@@ -11872,6 +11884,6 @@
       "targets": {}
     }
   ],
-  "revision": "cc91f7a1576b010b",
-  "updated_at": "2026-12-09T11:59:16+09:00"
+  "revision": "80dd0991c1e92bd4",
+  "updated_at": "2026-12-09T12:13:15+09:00"
 }
