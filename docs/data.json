@@ -2980,6 +2980,41 @@
           "source": "live"
         },
         {
+          "key": "live:jer_20261210_Nla8M6SaYTyADqh35XEq",
+          "id": "jer._.y150",
+          "name": "서하 (혜나’s pick)",
+          "url": "https://www.instagram.com/jer._.y150/",
+          "who": "양제현",
+          "campaign": "26FW",
+          "country": "한국",
+          "channel": "인스타그램",
+          "group": "한국",
+          "status": "게시완료",
+          "stage": "⑦",
+          "free": false,
+          "price": null,
+          "fee_label": "35만 (세전)",
+          "content_cost": null,
+          "avg": null,
+          "exp_ss": null,
+          "shoot": null,
+          "store": "",
+          "planned_upload": null,
+          "upload": "2026-12-10",
+          "post_url": "https://www.instagram.com/reel/DgxFLGFyZxo/",
+          "measured": null,
+          "views": null,
+          "likes": null,
+          "comments": null,
+          "shares": null,
+          "saves": null,
+          "windows": {},
+          "revenue": null,
+          "purchases": null,
+          "revenue_window": null,
+          "source": "live"
+        },
+        {
           "key": "contact:키높이:iffyssi",
           "id": "iffyssi",
           "url": "https://www.instagram.com/iffyssi/",
@@ -3335,7 +3370,7 @@
       "targets": {},
       "store_ads": [],
       "source_url": "https://jehyeonyang-oss.github.io/chaakan-creator-guide/edit-status/",
-      "source_at": "2026-12-10T16:20:03.460291+00:00",
+      "source_at": "2026-12-10T16:49:55.492949+00:00",
       "source_state": "ok"
     },
     {
@@ -11962,6 +11997,6 @@
       "targets": {}
     }
   ],
-  "revision": "4c4085b176706b82",
-  "updated_at": "2026-12-11T01:51:16+09:00"
+  "revision": "d53090cfe60ae365",
+  "updated_at": "2026-12-11T01:57:15+09:00"
 }
