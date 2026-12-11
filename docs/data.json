@@ -3142,9 +3142,9 @@
             "14d": null,
             "latest": null
           },
-          "revenue": null,
-          "purchases": null,
-          "revenue_window": null,
+          "revenue": 0,
+          "purchases": 0,
+          "revenue_window": "2026-12-11~2026-12-11",
           "source": "live"
         },
         {
@@ -3183,9 +3183,9 @@
             "14d": null,
             "latest": null
           },
-          "revenue": null,
-          "purchases": null,
-          "revenue_window": null,
+          "revenue": 0,
+          "purchases": 0,
+          "revenue_window": "2026-12-11~2026-12-11",
           "source": "live"
         },
         {
@@ -12153,6 +12153,6 @@
       "targets": {}
     }
   ],
-  "revision": "da7abce9d7515ed9",
-  "updated_at": "2026-12-11T20:31:15+09:00"
+  "revision": "7e973b4eff1b7602",
+  "updated_at": "2026-12-11T20:43:15+09:00"
 }
