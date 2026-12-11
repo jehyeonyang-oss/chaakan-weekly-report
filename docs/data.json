@@ -1595,10 +1595,10 @@
           "planned_upload": null,
           "upload": "2026-11-27",
           "post_url": "https://www.instagram.com/p/DgPeGJLklIZ/",
-          "measured": "2026-12-04",
+          "measured": "2026-12-11",
           "views": null,
-          "likes": 453.0,
-          "comments": 6.0,
+          "likes": 478.0,
+          "comments": 7.0,
           "shares": null,
           "saves": null,
           "windows": {
@@ -1641,18 +1641,30 @@
               "collectionDelaySeconds": 268,
               "viewsStatus": "reference_missing"
             },
-            "14d": null,
-            "latest": {
+            "14d": {
               "views": null,
-              "likes": 453.0,
-              "comments": 6.0,
+              "likes": 478.0,
+              "comments": 7.0,
               "shares": null,
               "saves": null,
-              "at": 1796380522277,
+              "at": 1796987122605,
               "viewsAt": null,
               "metricStatus": {},
               "isLate": false,
-              "collectionDelaySeconds": 268,
+              "collectionDelaySeconds": 2068,
+              "viewsStatus": "reference_missing"
+            },
+            "latest": {
+              "views": null,
+              "likes": 478.0,
+              "comments": 7.0,
+              "shares": null,
+              "saves": null,
+              "at": 1796987122605,
+              "viewsAt": null,
+              "metricStatus": {},
+              "isLate": false,
+              "collectionDelaySeconds": 2068,
               "viewsStatus": "reference_missing"
             }
           },
@@ -3532,7 +3544,7 @@
       "targets": {},
       "store_ads": [],
       "source_url": "https://jehyeonyang-oss.github.io/chaakan-creator-guide/edit-status/",
-      "source_at": "2026-12-11T10:31:38.901816+00:00",
+      "source_at": "2026-12-11T11:05:52.382088+00:00",
       "source_state": "ok"
     },
     {
@@ -12141,6 +12153,6 @@
       "targets": {}
     }
   ],
-  "revision": "a4b2c7cc913ecb54",
-  "updated_at": "2026-12-11T20:15:15+09:00"
+  "revision": "c2723cdd1574891b",
+  "updated_at": "2026-12-11T20:23:15+09:00"
 }
