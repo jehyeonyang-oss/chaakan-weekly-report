@@ -3231,27 +3231,39 @@
           "upload": "2026-12-11",
           "post_url": "https://www.instagram.com/reel/DgzYaM7hMXN/",
           "measured": "2026-12-12",
-          "views": 6197.0,
-          "likes": null,
-          "comments": null,
-          "shares": null,
-          "saves": null,
+          "views": 6366.0,
+          "likes": 34.0,
+          "comments": 10.0,
+          "shares": 10.0,
+          "saves": 13.0,
           "windows": {
-            "24h": null,
+            "24h": {
+              "views": 6366.0,
+              "likes": 34.0,
+              "comments": 10.0,
+              "shares": 10.0,
+              "saves": 13.0,
+              "at": 1797066921129,
+              "viewsAt": 1797066946237,
+              "metricStatus": {},
+              "isLate": false,
+              "collectionDelaySeconds": 89,
+              "viewsStatus": null
+            },
             "48h": null,
             "7d": null,
             "14d": null,
             "latest": {
-              "views": 6197.0,
-              "likes": null,
-              "comments": null,
-              "shares": null,
-              "saves": null,
-              "at": 1797062755875,
-              "viewsAt": null,
+              "views": 6366.0,
+              "likes": 34.0,
+              "comments": 10.0,
+              "shares": 10.0,
+              "saves": 13.0,
+              "at": 1797066921129,
+              "viewsAt": 1797066946237,
               "metricStatus": {},
               "isLate": false,
-              "collectionDelaySeconds": null,
+              "collectionDelaySeconds": 89,
               "viewsStatus": null
             }
           },
@@ -3320,9 +3332,9 @@
               "viewsStatus": null
             }
           },
-          "revenue": null,
-          "purchases": null,
-          "revenue_window": null,
+          "revenue": 0,
+          "purchases": 0,
+          "revenue_window": "2026-12-11~2026-12-12",
           "source": "live"
         },
         {
@@ -12308,6 +12320,6 @@
       "targets": {}
     }
   ],
-  "revision": "9c0fe0d1988d2739",
-  "updated_at": "2026-12-12T18:39:15+09:00"
+  "revision": "4b1a3c0948b2ffc3",
+  "updated_at": "2026-12-12T18:43:15+09:00"
 }
