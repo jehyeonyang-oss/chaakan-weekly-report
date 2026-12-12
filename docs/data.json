@@ -3275,7 +3275,7 @@
           "free": false,
           "price": null,
           "fee_label": "12만 (세전, PA 3개월 5만/1개월 2만 별도)",
-          "content_cost": null,
+          "content_cost": 132160.0,
           "avg": null,
           "exp_ss": null,
           "shoot": null,
@@ -3283,13 +3283,43 @@
           "planned_upload": null,
           "upload": "2026-12-11",
           "post_url": "https://www.instagram.com/reel/DgzUqSHvfBD/",
-          "measured": null,
-          "views": null,
-          "likes": null,
-          "comments": null,
-          "shares": null,
-          "saves": null,
-          "windows": {},
+          "measured": "2026-12-12",
+          "views": 4543.0,
+          "likes": 32.0,
+          "comments": 30.0,
+          "shares": 21.0,
+          "saves": 26.0,
+          "windows": {
+            "24h": {
+              "views": 4543.0,
+              "likes": 32.0,
+              "comments": 30.0,
+              "shares": 21.0,
+              "saves": 26.0,
+              "at": 1797066322037,
+              "viewsAt": 1797066346734,
+              "metricStatus": {},
+              "isLate": false,
+              "collectionDelaySeconds": 1455,
+              "viewsStatus": null
+            },
+            "48h": null,
+            "7d": null,
+            "14d": null,
+            "latest": {
+              "views": 4543.0,
+              "likes": 32.0,
+              "comments": 30.0,
+              "shares": 21.0,
+              "saves": 26.0,
+              "at": 1797066322037,
+              "viewsAt": 1797066346734,
+              "metricStatus": {},
+              "isLate": false,
+              "collectionDelaySeconds": 1455,
+              "viewsStatus": null
+            }
+          },
           "revenue": null,
           "purchases": null,
           "revenue_window": null,
@@ -12278,6 +12308,6 @@
       "targets": {}
     }
   ],
-  "revision": "79a084f7b592cdf2",
-  "updated_at": "2026-12-12T18:09:15+09:00"
+  "revision": "f393c762542a5893",
+  "updated_at": "2026-12-12T18:13:15+09:00"
 }
