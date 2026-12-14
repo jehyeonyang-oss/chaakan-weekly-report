@@ -3,7 +3,7 @@
     {
       "slug": "content",
       "name": "콘텐츠기획",
-      "asof": "2026-12-14",
+      "asof": "2026-12-15",
       "period": "",
       "people": [
         {
@@ -4337,7 +4337,7 @@
     {
       "slug": "marketing",
       "name": "마케팅",
-      "asof": "2026-12-14",
+      "asof": "2026-12-15",
       "period": "원본 전체 기간 누적",
       "people": [
         {
@@ -11454,7 +11454,7 @@
       "slug": "overseas",
       "name": "해외시딩",
       "sheet_url": "https://docs.google.com/spreadsheets/d/1qZ0Goun7uHdukWa1xFqyikBRWuVf5zxNjeZq-KPUvSY/edit",
-      "asof": "2026-12-14",
+      "asof": "2026-12-15",
       "period": "",
       "people": [
         {
@@ -12976,6 +12976,6 @@
       "targets": {}
     }
   ],
-  "revision": "29e80f62c5b8aeb6",
-  "updated_at": "2026-12-14T23:53:15+09:00"
+  "revision": "edb219100b75083e",
+  "updated_at": "2026-12-15T00:01:15+09:00"
 }
