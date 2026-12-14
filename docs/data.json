@@ -3888,9 +3888,9 @@
             "14d": null,
             "latest": null
           },
-          "revenue": null,
-          "purchases": null,
-          "revenue_window": null,
+          "revenue": 0,
+          "purchases": 0,
+          "revenue_window": "2026-12-14~2026-12-14",
           "source": "live"
         },
         {
@@ -3922,10 +3922,16 @@
           "comments": null,
           "shares": null,
           "saves": null,
-          "windows": {},
-          "revenue": null,
-          "purchases": null,
-          "revenue_window": null,
+          "windows": {
+            "24h": null,
+            "48h": null,
+            "7d": null,
+            "14d": null,
+            "latest": null
+          },
+          "revenue": 0,
+          "purchases": 0,
+          "revenue_window": "2026-12-14~2026-12-14",
           "source": "live"
         },
         {
@@ -12929,6 +12935,6 @@
       "targets": {}
     }
   ],
-  "revision": "cddc31f24d10fc7c",
-  "updated_at": "2026-12-14T19:09:15+09:00"
+  "revision": "a7a8ac9e84cf17e4",
+  "updated_at": "2026-12-14T19:15:15+09:00"
 }
