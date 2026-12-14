@@ -216,7 +216,7 @@
           },
           "revenue": 50920,
           "purchases": 1,
-          "revenue_window": "2026-12-01~2026-12-13",
+          "revenue_window": "2026-12-01~2026-12-14",
           "source": "live"
         },
         {
@@ -1581,7 +1581,7 @@
           },
           "revenue": 0,
           "purchases": 0,
-          "revenue_window": "2026-12-05~2026-12-13",
+          "revenue_window": "2026-12-05~2026-12-14",
           "source": "live"
         },
         {
@@ -2369,7 +2369,7 @@
           },
           "revenue": 71920,
           "purchases": 1,
-          "revenue_window": "2026-11-30~2026-12-13",
+          "revenue_window": "2026-11-30~2026-12-14",
           "source": "live"
         },
         {
@@ -2535,7 +2535,7 @@
           },
           "revenue": 0,
           "purchases": 0,
-          "revenue_window": "2026-12-01~2026-12-13",
+          "revenue_window": "2026-12-01~2026-12-14",
           "source": "live"
         },
         {
@@ -2624,7 +2624,7 @@
           },
           "revenue": 0,
           "purchases": 0,
-          "revenue_window": "2026-12-03~2026-12-13",
+          "revenue_window": "2026-12-03~2026-12-14",
           "source": "live"
         },
         {
@@ -2701,7 +2701,7 @@
           },
           "revenue": 50920,
           "purchases": 1,
-          "revenue_window": "2026-12-06~2026-12-13",
+          "revenue_window": "2026-12-06~2026-12-14",
           "source": "live"
         },
         {
@@ -2790,7 +2790,7 @@
           },
           "revenue": 113840,
           "purchases": 2,
-          "revenue_window": "2026-12-05~2026-12-13",
+          "revenue_window": "2026-12-05~2026-12-14",
           "source": "live"
         },
         {
@@ -2879,7 +2879,7 @@
           },
           "revenue": 0,
           "purchases": 0,
-          "revenue_window": "2026-12-05~2026-12-13",
+          "revenue_window": "2026-12-05~2026-12-14",
           "source": "live"
         },
         {
@@ -2956,7 +2956,7 @@
           },
           "revenue": 0,
           "purchases": 0,
-          "revenue_window": "2026-12-07~2026-12-13",
+          "revenue_window": "2026-12-07~2026-12-14",
           "source": "live"
         },
         {
@@ -3033,7 +3033,7 @@
           },
           "revenue": 0,
           "purchases": 0,
-          "revenue_window": "2026-12-08~2026-12-13",
+          "revenue_window": "2026-12-08~2026-12-14",
           "source": "live"
         },
         {
@@ -3110,7 +3110,7 @@
           },
           "revenue": 0,
           "purchases": 0,
-          "revenue_window": "2026-12-08~2026-12-13",
+          "revenue_window": "2026-12-08~2026-12-14",
           "source": "live"
         },
         {
@@ -3187,7 +3187,7 @@
           },
           "revenue": 86740,
           "purchases": 3,
-          "revenue_window": "2026-12-10~2026-12-13",
+          "revenue_window": "2026-12-10~2026-12-14",
           "source": "live"
         },
         {
@@ -3252,7 +3252,7 @@
           },
           "revenue": 0,
           "purchases": 0,
-          "revenue_window": "2026-12-11~2026-12-13",
+          "revenue_window": "2026-12-11~2026-12-14",
           "source": "live"
         },
         {
@@ -3278,12 +3278,12 @@
           "planned_upload": null,
           "upload": "2026-12-11",
           "post_url": "https://www.instagram.com/reel/DgzYaM7hMXN/",
-          "measured": "2026-12-12",
-          "views": 6366.0,
-          "likes": 34.0,
+          "measured": "2026-12-14",
+          "views": 7872.0,
+          "likes": 47.0,
           "comments": 10.0,
-          "shares": 10.0,
-          "saves": 13.0,
+          "shares": 11.0,
+          "saves": 18.0,
           "windows": {
             "24h": {
               "views": 6366.0,
@@ -3298,26 +3298,38 @@
               "collectionDelaySeconds": 89,
               "viewsStatus": null
             },
-            "48h": null,
+            "48h": {
+              "views": 7872.0,
+              "likes": 47.0,
+              "comments": 10.0,
+              "shares": 11.0,
+              "saves": 18.0,
+              "at": 1797211253298,
+              "viewsAt": 1797211303611,
+              "metricStatus": {},
+              "isLate": true,
+              "collectionDelaySeconds": 58021,
+              "viewsStatus": null
+            },
             "7d": null,
             "14d": null,
             "latest": {
-              "views": 6366.0,
-              "likes": 34.0,
+              "views": 7872.0,
+              "likes": 47.0,
               "comments": 10.0,
-              "shares": 10.0,
-              "saves": 13.0,
-              "at": 1797066921129,
-              "viewsAt": 1797066946237,
+              "shares": 11.0,
+              "saves": 18.0,
+              "at": 1797211253298,
+              "viewsAt": 1797211303611,
               "metricStatus": {},
-              "isLate": false,
-              "collectionDelaySeconds": 89,
+              "isLate": true,
+              "collectionDelaySeconds": 58021,
               "viewsStatus": null
             }
           },
           "revenue": 0,
           "purchases": 0,
-          "revenue_window": "2026-12-11~2026-12-13",
+          "revenue_window": "2026-12-11~2026-12-14",
           "source": "live"
         },
         {
@@ -3382,7 +3394,7 @@
           },
           "revenue": 0,
           "purchases": 0,
-          "revenue_window": "2026-12-11~2026-12-13",
+          "revenue_window": "2026-12-11~2026-12-14",
           "source": "live"
         },
         {
@@ -12386,6 +12398,6 @@
       "targets": {}
     }
   ],
-  "revision": "1d5eac94ac9b0f80",
-  "updated_at": "2026-12-14T10:31:15+09:00"
+  "revision": "d5875e5d192b187b",
+  "updated_at": "2026-12-14T10:45:15+09:00"
 }
