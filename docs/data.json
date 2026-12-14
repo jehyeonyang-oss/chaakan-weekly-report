@@ -3178,7 +3178,7 @@
           "upload": "2026-12-10",
           "post_url": "https://www.instagram.com/reel/DgxFLGFyZxo/",
           "measured": "2026-12-12",
-          "views": 1820000.0,
+          "views": 15000.0,
           "likes": 157.0,
           "comments": 35.0,
           "shares": 18.0,
@@ -3198,7 +3198,7 @@
               "viewsStatus": null
             },
             "48h": {
-              "views": 1820000.0,
+              "views": 15000.0,
               "likes": 157.0,
               "comments": 35.0,
               "shares": 18.0,
@@ -3213,7 +3213,7 @@
             "7d": null,
             "14d": null,
             "latest": {
-              "views": 1820000.0,
+              "views": 15000.0,
               "likes": 157.0,
               "comments": 35.0,
               "shares": 18.0,
@@ -3782,8 +3782,8 @@
               "viewsStatus": null
             }
           },
-          "revenue": 0,
-          "purchases": 0,
+          "revenue": 35900,
+          "purchases": 1,
           "revenue_window": "2026-12-14~2026-12-14",
           "source": "live"
         },
@@ -12935,6 +12935,6 @@
       "targets": {}
     }
   ],
-  "revision": "61afcc999cd64e9f",
-  "updated_at": "2026-12-14T20:13:16+09:00"
+  "revision": "a282fa933471178a",
+  "updated_at": "2026-12-14T20:15:15+09:00"
 }
