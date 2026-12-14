@@ -2308,12 +2308,12 @@
           "planned_upload": null,
           "upload": "2026-11-30",
           "post_url": "https://www.instagram.com/reel/DgXFB1tyZ8q/",
-          "measured": "2026-12-07",
-          "views": 27000.0,
-          "likes": 123.0,
-          "comments": 22.0,
-          "shares": 176.0,
-          "saves": 140.0,
+          "measured": "2026-12-14",
+          "views": 29000.0,
+          "likes": 134.0,
+          "comments": 31.0,
+          "shares": 180.0,
+          "saves": 148.0,
           "windows": {
             "24h": {
               "views": 16000.0,
@@ -2354,18 +2354,30 @@
               "collectionDelaySeconds": 275,
               "viewsStatus": null
             },
-            "14d": null,
-            "latest": {
-              "views": 27000.0,
-              "likes": 123.0,
-              "comments": 22.0,
-              "shares": 176.0,
-              "saves": 140.0,
-              "at": 1796635822230,
-              "viewsAt": 1796635847258,
+            "14d": {
+              "views": 29000.0,
+              "likes": 134.0,
+              "comments": 31.0,
+              "shares": 180.0,
+              "saves": 148.0,
+              "at": 1797240619961,
+              "viewsAt": 1797240643847,
               "metricStatus": {},
               "isLate": false,
-              "collectionDelaySeconds": 275,
+              "collectionDelaySeconds": 272,
+              "viewsStatus": null
+            },
+            "latest": {
+              "views": 29000.0,
+              "likes": 134.0,
+              "comments": 31.0,
+              "shares": 180.0,
+              "saves": 148.0,
+              "at": 1797240619961,
+              "viewsAt": 1797240643847,
+              "metricStatus": {},
+              "isLate": false,
+              "collectionDelaySeconds": 272,
               "viewsStatus": null
             }
           },
@@ -3798,18 +3810,42 @@
           "planned_upload": null,
           "upload": "2026-12-11",
           "post_url": "https://www.instagram.com/reel/Dgzrb6zhjAL/",
-          "measured": null,
-          "views": null,
+          "measured": "2026-12-14",
+          "views": 11000.0,
           "likes": null,
-          "comments": null,
-          "shares": null,
-          "saves": null,
+          "comments": 19.0,
+          "shares": 23.0,
+          "saves": 36.0,
           "windows": {
             "24h": null,
-            "48h": null,
+            "48h": {
+              "views": 11000.0,
+              "likes": null,
+              "comments": 19.0,
+              "shares": 23.0,
+              "saves": 36.0,
+              "at": 1797240027714,
+              "viewsAt": 1797240051954,
+              "metricStatus": {},
+              "isLate": true,
+              "collectionDelaySeconds": 76819,
+              "viewsStatus": null
+            },
             "7d": null,
             "14d": null,
-            "latest": null
+            "latest": {
+              "views": 11000.0,
+              "likes": null,
+              "comments": 19.0,
+              "shares": 23.0,
+              "saves": 36.0,
+              "at": 1797240027714,
+              "viewsAt": 1797240051954,
+              "metricStatus": {},
+              "isLate": true,
+              "collectionDelaySeconds": 76819,
+              "viewsStatus": null
+            }
           },
           "revenue": 0,
           "purchases": 0,
@@ -3831,7 +3867,7 @@
           "free": false,
           "price": 500000.0,
           "fee_label": "50만",
-          "content_cost": null,
+          "content_cost": 512160.0,
           "avg": null,
           "exp_ss": null,
           "shoot": null,
@@ -3845,7 +3881,13 @@
           "comments": null,
           "shares": null,
           "saves": null,
-          "windows": {},
+          "windows": {
+            "24h": null,
+            "48h": null,
+            "7d": null,
+            "14d": null,
+            "latest": null
+          },
           "revenue": null,
           "purchases": null,
           "revenue_window": null,
@@ -12852,6 +12894,6 @@
       "targets": {}
     }
   ],
-  "revision": "01d42a1cfe8c2f46",
-  "updated_at": "2026-12-14T18:33:15+09:00"
+  "revision": "c4ed6a02c63cb481",
+  "updated_at": "2026-12-14T18:43:15+09:00"
 }
