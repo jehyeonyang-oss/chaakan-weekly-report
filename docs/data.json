@@ -3929,8 +3929,8 @@
             "14d": null,
             "latest": null
           },
-          "revenue": 57820,
-          "purchases": 1,
+          "revenue": 0,
+          "purchases": 0,
           "revenue_window": "2026-12-14~2026-12-15",
           "source": "live"
         },
@@ -12976,6 +12976,6 @@
       "targets": {}
     }
   ],
-  "revision": "50fc6ff36cbaa40e",
-  "updated_at": "2026-12-15T03:05:15+09:00"
+  "revision": "fa029a2e30029649",
+  "updated_at": "2026-12-15T03:15:15+09:00"
 }
