@@ -3562,11 +3562,11 @@
           "planned_upload": null,
           "upload": "2026-12-13",
           "post_url": "https://www.instagram.com/reel/Dg4cHtKRfoE/",
-          "measured": "2026-12-14",
-          "views": 1417.0,
-          "likes": 46.0,
+          "measured": "2026-12-15",
+          "views": 3619.0,
+          "likes": 49.0,
           "comments": 18.0,
-          "shares": 51.0,
+          "shares": 54.0,
           "saves": 8.0,
           "windows": {
             "24h": {
@@ -3582,20 +3582,32 @@
               "collectionDelaySeconds": 168,
               "viewsStatus": null
             },
-            "48h": null,
+            "48h": {
+              "views": 3619.0,
+              "likes": 49.0,
+              "comments": 18.0,
+              "shares": 54.0,
+              "saves": 8.0,
+              "at": 1797324319137,
+              "viewsAt": 1797324342274,
+              "metricStatus": {},
+              "isLate": false,
+              "collectionDelaySeconds": 1369,
+              "viewsStatus": null
+            },
             "7d": null,
             "14d": null,
             "latest": {
-              "views": 1417.0,
-              "likes": 46.0,
+              "views": 3619.0,
+              "likes": 49.0,
               "comments": 18.0,
-              "shares": 51.0,
+              "shares": 54.0,
               "saves": 8.0,
-              "at": 1797236718708,
-              "viewsAt": 1797236741565,
+              "at": 1797324319137,
+              "viewsAt": 1797324342274,
               "metricStatus": {},
               "isLate": false,
-              "collectionDelaySeconds": 168,
+              "collectionDelaySeconds": 1369,
               "viewsStatus": null
             }
           },
@@ -4050,7 +4062,7 @@
           "free": false,
           "price": null,
           "fee_label": "70만 (VAT 별도)",
-          "content_cost": null,
+          "content_cost": 707476.0,
           "avg": null,
           "exp_ss": null,
           "shoot": null,
@@ -4064,10 +4076,16 @@
           "comments": null,
           "shares": null,
           "saves": null,
-          "windows": {},
-          "revenue": null,
-          "purchases": null,
-          "revenue_window": null,
+          "windows": {
+            "24h": null,
+            "48h": null,
+            "7d": null,
+            "14d": null,
+            "latest": null
+          },
+          "revenue": 0,
+          "purchases": 0,
+          "revenue_window": "2026-12-15~2026-12-15",
           "source": "live"
         },
         {
@@ -4099,10 +4117,16 @@
           "comments": null,
           "shares": null,
           "saves": null,
-          "windows": {},
-          "revenue": null,
-          "purchases": null,
-          "revenue_window": null,
+          "windows": {
+            "24h": null,
+            "48h": null,
+            "7d": null,
+            "14d": null,
+            "latest": null
+          },
+          "revenue": 31720,
+          "purchases": 1,
+          "revenue_window": "2026-12-15~2026-12-15",
           "source": "live"
         },
         {
@@ -4120,7 +4144,7 @@
           "free": false,
           "price": null,
           "fee_label": "20만 (VAT 여부 미확인)",
-          "content_cost": null,
+          "content_cost": 212160.0,
           "avg": null,
           "exp_ss": null,
           "shoot": null,
@@ -4134,10 +4158,16 @@
           "comments": null,
           "shares": null,
           "saves": null,
-          "windows": {},
-          "revenue": null,
-          "purchases": null,
-          "revenue_window": null,
+          "windows": {
+            "24h": null,
+            "48h": null,
+            "7d": null,
+            "14d": null,
+            "latest": null
+          },
+          "revenue": 0,
+          "purchases": 0,
+          "revenue_window": "2026-12-15~2026-12-15",
           "source": "live"
         },
         {
@@ -13141,6 +13171,6 @@
       "targets": {}
     }
   ],
-  "revision": "1be158f85898afd0",
-  "updated_at": "2026-12-15T18:05:15+09:00"
+  "revision": "ee9375489c13be20",
+  "updated_at": "2026-12-15T18:15:16+09:00"
 }
