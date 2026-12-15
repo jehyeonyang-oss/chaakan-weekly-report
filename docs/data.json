@@ -2550,8 +2550,8 @@
               "viewsStatus": "reference_missing"
             }
           },
-          "revenue": 0,
-          "purchases": 0,
+          "revenue": 55920,
+          "purchases": 1,
           "revenue_window": "2026-12-01~2026-12-15",
           "source": "live"
         },
@@ -3023,12 +3023,12 @@
           "planned_upload": null,
           "upload": "2026-12-08",
           "post_url": "https://www.instagram.com/reel/Dgr6xxvy4OR/",
-          "measured": "2026-12-10",
-          "views": 42000.0,
-          "likes": 514.0,
-          "comments": 16.0,
-          "shares": 203.0,
-          "saves": 220.0,
+          "measured": "2026-12-15",
+          "views": 102000.0,
+          "likes": 733.0,
+          "comments": 60.0,
+          "shares": 514.0,
+          "saves": 221.0,
           "windows": {
             "24h": {
               "views": 40000.0,
@@ -3056,19 +3056,31 @@
               "collectionDelaySeconds": 4206,
               "viewsStatus": null
             },
-            "7d": null,
+            "7d": {
+              "views": 102000.0,
+              "likes": 733.0,
+              "comments": 60.0,
+              "shares": 514.0,
+              "saves": 221.0,
+              "at": 1797335419808,
+              "viewsAt": 1797335460490,
+              "metricStatus": {},
+              "isLate": false,
+              "collectionDelaySeconds": 604,
+              "viewsStatus": null
+            },
             "14d": null,
             "latest": {
-              "views": 42000.0,
-              "likes": 514.0,
-              "comments": 16.0,
-              "shares": 203.0,
-              "saves": 220.0,
-              "at": 1796907021842,
-              "viewsAt": 1796907066675,
+              "views": 102000.0,
+              "likes": 733.0,
+              "comments": 60.0,
+              "shares": 514.0,
+              "saves": 221.0,
+              "at": 1797335419808,
+              "viewsAt": 1797335460490,
               "metricStatus": {},
-              "isLate": true,
-              "collectionDelaySeconds": 4206,
+              "isLate": false,
+              "collectionDelaySeconds": 604,
               "viewsStatus": null
             }
           },
@@ -4029,18 +4041,42 @@
           "planned_upload": null,
           "upload": "2026-12-14",
           "post_url": "https://www.instagram.com/p/Dg7U39oSHvE/",
-          "measured": null,
+          "measured": "2026-12-15",
           "views": null,
           "likes": null,
-          "comments": null,
+          "comments": 124.0,
           "shares": null,
-          "saves": null,
+          "saves": 197.0,
           "windows": {
-            "24h": null,
+            "24h": {
+              "views": null,
+              "likes": null,
+              "comments": 124.0,
+              "shares": null,
+              "saves": 197.0,
+              "at": 1797335118774,
+              "viewsAt": null,
+              "metricStatus": {},
+              "isLate": false,
+              "collectionDelaySeconds": 1643,
+              "viewsStatus": "target_not_verified_in_bounded_grid"
+            },
             "48h": null,
             "7d": null,
             "14d": null,
-            "latest": null
+            "latest": {
+              "views": null,
+              "likes": null,
+              "comments": 124.0,
+              "shares": null,
+              "saves": 197.0,
+              "at": 1797335118774,
+              "viewsAt": null,
+              "metricStatus": {},
+              "isLate": false,
+              "collectionDelaySeconds": 1643,
+              "viewsStatus": "target_not_verified_in_bounded_grid"
+            }
           },
           "revenue": 0,
           "purchases": 0,
@@ -13318,6 +13354,6 @@
       "targets": {}
     }
   ],
-  "revision": "5d06120843b26a11",
-  "updated_at": "2026-12-15T21:01:14+09:00"
+  "revision": "429a4de9884e22ce",
+  "updated_at": "2026-12-15T21:15:14+09:00"
 }
