@@ -4036,6 +4036,41 @@
           "source": "live"
         },
         {
+          "key": "live:aromi_20261215_hyenapick",
+          "id": "roselee_aromi",
+          "name": "아로미 (혜나’s pick)",
+          "url": "https://www.instagram.com/roselee_aromi/",
+          "who": "양제현",
+          "campaign": "26FW",
+          "country": "한국",
+          "channel": "인스타그램",
+          "group": "한국",
+          "status": "게시완료",
+          "stage": "⑦",
+          "free": false,
+          "price": null,
+          "fee_label": "70만 (VAT 별도)",
+          "content_cost": null,
+          "avg": null,
+          "exp_ss": null,
+          "shoot": null,
+          "store": "",
+          "planned_upload": null,
+          "upload": "2026-12-15",
+          "post_url": "https://www.instagram.com/p/Dg9Woc7Ahfy/",
+          "measured": null,
+          "views": null,
+          "likes": null,
+          "comments": null,
+          "shares": null,
+          "saves": null,
+          "windows": {},
+          "revenue": null,
+          "purchases": null,
+          "revenue_window": null,
+          "source": "live"
+        },
+        {
           "key": "contact:키높이:iffyssi",
           "id": "iffyssi",
           "url": "https://www.instagram.com/iffyssi/",
@@ -4391,7 +4426,7 @@
       "targets": {},
       "store_ads": [],
       "source_url": "https://jehyeonyang-oss.github.io/chaakan-creator-guide/edit-status/",
-      "source_at": "2026-12-15T08:41:39.524676+00:00",
+      "source_at": "2026-12-15T08:45:12.918266+00:00",
       "source_state": "ok"
     },
     {
@@ -13036,6 +13071,6 @@
       "targets": {}
     }
   ],
-  "revision": "c09fd124bcab2c79",
-  "updated_at": "2026-12-15T17:45:15+09:00"
+  "revision": "a14dafc6eac15943",
+  "updated_at": "2026-12-15T17:47:24+09:00"
 }
