@@ -4103,7 +4103,7 @@
           "free": false,
           "price": null,
           "fee_label": "25만 (세전)",
-          "content_cost": null,
+          "content_cost": 257476.0,
           "avg": null,
           "exp_ss": null,
           "shoot": null,
@@ -4185,7 +4185,7 @@
           "free": false,
           "price": null,
           "fee_label": "70만 (세전)",
-          "content_cost": null,
+          "content_cost": 718480.0,
           "avg": null,
           "exp_ss": null,
           "shoot": null,
@@ -4193,16 +4193,46 @@
           "planned_upload": null,
           "upload": "2026-12-14",
           "post_url": "https://www.instagram.com/reel/Dg7Guyhy1pC/",
-          "measured": null,
-          "views": null,
+          "measured": "2026-12-15",
+          "views": 29000.0,
           "likes": null,
-          "comments": null,
-          "shares": null,
-          "saves": null,
-          "windows": {},
-          "revenue": null,
-          "purchases": null,
-          "revenue_window": null,
+          "comments": 15.0,
+          "shares": 33.0,
+          "saves": 40.0,
+          "windows": {
+            "24h": {
+              "views": 29000.0,
+              "likes": null,
+              "comments": 15.0,
+              "shares": 33.0,
+              "saves": 40.0,
+              "at": 1797326419800,
+              "viewsAt": 1797326444652,
+              "metricStatus": {},
+              "isLate": false,
+              "collectionDelaySeconds": 319,
+              "viewsStatus": null
+            },
+            "48h": null,
+            "7d": null,
+            "14d": null,
+            "latest": {
+              "views": 29000.0,
+              "likes": null,
+              "comments": 15.0,
+              "shares": 33.0,
+              "saves": 40.0,
+              "at": 1797326419800,
+              "viewsAt": 1797326444652,
+              "metricStatus": {},
+              "isLate": false,
+              "collectionDelaySeconds": 319,
+              "viewsStatus": null
+            }
+          },
+          "revenue": 0,
+          "purchases": 0,
+          "revenue_window": "2026-12-14~2026-12-15",
           "source": "live"
         },
         {
@@ -4220,7 +4250,7 @@
           "free": false,
           "price": null,
           "fee_label": "4만 (세전)",
-          "content_cost": null,
+          "content_cost": 52160.0,
           "avg": null,
           "exp_ss": null,
           "shoot": null,
@@ -4234,10 +4264,16 @@
           "comments": null,
           "shares": null,
           "saves": null,
-          "windows": {},
-          "revenue": null,
-          "purchases": null,
-          "revenue_window": null,
+          "windows": {
+            "24h": null,
+            "48h": null,
+            "7d": null,
+            "14d": null,
+            "latest": null
+          },
+          "revenue": 0,
+          "purchases": 0,
+          "revenue_window": "2026-12-15~2026-12-15",
           "source": "live"
         },
         {
@@ -4269,10 +4305,16 @@
           "comments": null,
           "shares": null,
           "saves": null,
-          "windows": {},
-          "revenue": null,
-          "purchases": null,
-          "revenue_window": null,
+          "windows": {
+            "24h": null,
+            "48h": null,
+            "7d": null,
+            "14d": null,
+            "latest": null
+          },
+          "revenue": 0,
+          "purchases": 0,
+          "revenue_window": "2026-12-15~2026-12-15",
           "source": "live"
         },
         {
@@ -13276,6 +13318,6 @@
       "targets": {}
     }
   ],
-  "revision": "660a66a2d4326960",
-  "updated_at": "2026-12-15T18:37:15+09:00"
+  "revision": "e4fdde5e744d1c56",
+  "updated_at": "2026-12-15T18:45:15+09:00"
 }
