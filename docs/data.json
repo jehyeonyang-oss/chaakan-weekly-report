@@ -4004,7 +4004,7 @@
           "free": false,
           "price": 600000.0,
           "fee_label": "60만",
-          "content_cost": null,
+          "content_cost": 615680.0,
           "avg": null,
           "exp_ss": null,
           "shoot": null,
@@ -4887,8 +4887,7 @@
       "store_ads": [],
       "source_url": "https://jehyeonyang-oss.github.io/chaakan-creator-guide/edit-status/",
       "source_at": "2026-12-16T07:56:39.556923+00:00",
-      "source_state": "error",
-      "source_message": "기존 운영 페이지를 불러오지 못해 마지막 정상 데이터를 표시합니다."
+      "source_state": "ok"
     },
     {
       "slug": "marketing",
@@ -12053,12 +12052,12 @@
         }
       ],
       "targets": {},
-      "source_at": "2026-12-16T10:57:35+09:00",
-      "fetched_at": "2026-12-16T07:49:19.179Z",
-      "cost_basis": "marketing_source",
       "source_url": "https://chaakan-creator-hub.web.app/",
-      "source_state": "error",
-      "source_message": "마케팅 허브를 갱신하지 못해 마지막 정상 데이터를 표시합니다. 인증 상태를 확인해 주세요."
+      "source_state": "ok",
+      "source_message": "",
+      "source_at": "2026-12-16T10:57:35+09:00",
+      "fetched_at": "2026-12-16T08:11:19.836Z",
+      "cost_basis": "marketing_source"
     },
     {
       "slug": "overseas",
@@ -13583,11 +13582,9 @@
         }
       ],
       "ads": [],
-      "targets": {},
-      "source_state": "error",
-      "source_message": "해외시딩 시트 읽기 실패 · 마지막 정상 데이터를 표시합니다."
+      "targets": {}
     }
   ],
-  "revision": "f57288dac27c0d78",
-  "updated_at": "2026-12-16T17:05:15+09:00"
+  "revision": "c882c95c6a8da8db",
+  "updated_at": "2026-12-16T17:11:15+09:00"
 }
