@@ -4363,7 +4363,7 @@
           "free": false,
           "price": null,
           "fee_label": "60만 (세전)",
-          "content_cost": null,
+          "content_cost": 606860.0,
           "avg": null,
           "exp_ss": null,
           "shoot": null,
@@ -4439,7 +4439,7 @@
           "free": false,
           "price": null,
           "fee_label": "30만 (세전)",
-          "content_cost": null,
+          "content_cost": 323240.0,
           "avg": null,
           "exp_ss": null,
           "shoot": null,
@@ -4460,9 +4460,9 @@
             "14d": null,
             "latest": null
           },
-          "revenue": null,
-          "purchases": null,
-          "revenue_window": null,
+          "revenue": 0,
+          "purchases": 0,
+          "revenue_window": "2026-12-15~2026-12-16",
           "source": "live"
         },
         {
@@ -4501,9 +4501,9 @@
             "14d": null,
             "latest": null
           },
-          "revenue": null,
-          "purchases": null,
-          "revenue_window": null,
+          "revenue": 0,
+          "purchases": 0,
+          "revenue_window": "2026-12-15~2026-12-16",
           "source": "live"
         },
         {
@@ -13561,6 +13561,6 @@
       "targets": {}
     }
   ],
-  "revision": "b509c58cf42039ca",
-  "updated_at": "2026-12-16T13:01:15+09:00"
+  "revision": "aa83b6ebc25178ea",
+  "updated_at": "2026-12-16T13:13:15+09:00"
 }
