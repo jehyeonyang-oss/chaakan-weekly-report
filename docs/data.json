@@ -4453,7 +4453,13 @@
           "comments": null,
           "shares": null,
           "saves": null,
-          "windows": {},
+          "windows": {
+            "24h": null,
+            "48h": null,
+            "7d": null,
+            "14d": null,
+            "latest": null
+          },
           "revenue": null,
           "purchases": null,
           "revenue_window": null,
@@ -4474,7 +4480,7 @@
           "free": false,
           "price": null,
           "fee_label": "40만 (세전)",
-          "content_cost": null,
+          "content_cost": 407476.0,
           "avg": null,
           "exp_ss": null,
           "shoot": null,
@@ -4488,7 +4494,13 @@
           "comments": null,
           "shares": null,
           "saves": null,
-          "windows": {},
+          "windows": {
+            "24h": null,
+            "48h": null,
+            "7d": null,
+            "14d": null,
+            "latest": null
+          },
           "revenue": null,
           "purchases": null,
           "revenue_window": null,
@@ -13549,6 +13561,6 @@
       "targets": {}
     }
   ],
-  "revision": "34180c9c69a516b5",
-  "updated_at": "2026-12-16T12:29:17+09:00"
+  "revision": "c6f7d7963ac8dca2",
+  "updated_at": "2026-12-16T12:43:15+09:00"
 }
