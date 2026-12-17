@@ -3312,8 +3312,8 @@
               "viewsStatus": null
             }
           },
-          "revenue": 86740,
-          "purchases": 3,
+          "revenue": 113660,
+          "purchases": 4,
           "revenue_window": "2026-12-10~2026-12-18",
           "source": "live"
         },
@@ -12595,7 +12595,7 @@
       "source_state": "ok",
       "source_message": "",
       "source_at": "2026-12-18T06:28:32+09:00",
-      "fetched_at": "2026-12-17T23:29:18.965Z",
+      "fetched_at": "2026-12-17T23:45:18.416Z",
       "cost_basis": "marketing_source"
     },
     {
@@ -14124,6 +14124,6 @@
       "targets": {}
     }
   ],
-  "revision": "148b12ea5d0e809c",
-  "updated_at": "2026-12-18T08:29:15+09:00"
+  "revision": "d3a2d5125df49dd4",
+  "updated_at": "2026-12-18T08:45:15+09:00"
 }
