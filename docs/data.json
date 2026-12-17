@@ -4892,7 +4892,7 @@
           "upload": "2026-12-15",
           "post_url": "https://www.instagram.com/reel/Dg-HGoqtmAl/",
           "measured": "2026-12-17",
-          "views": 374.0,
+          "views": 388.0,
           "likes": 5.0,
           "comments": 2.0,
           "shares": null,
@@ -4911,20 +4911,32 @@
               "collectionDelaySeconds": 40860,
               "viewsStatus": null
             },
-            "48h": null,
-            "7d": null,
-            "14d": null,
-            "latest": {
-              "views": 374.0,
+            "48h": {
+              "views": 388.0,
               "likes": 5.0,
               "comments": 2.0,
               "shares": null,
               "saves": null,
-              "at": 1797467718799,
-              "viewsAt": 1797467742362,
+              "at": 1797513318495,
+              "viewsAt": 1797513340701,
               "metricStatus": {},
-              "isLate": true,
-              "collectionDelaySeconds": 40860,
+              "isLate": false,
+              "collectionDelaySeconds": 60,
+              "viewsStatus": null
+            },
+            "7d": null,
+            "14d": null,
+            "latest": {
+              "views": 388.0,
+              "likes": 5.0,
+              "comments": 2.0,
+              "shares": null,
+              "saves": null,
+              "at": 1797513318495,
+              "viewsAt": 1797513340701,
+              "metricStatus": {},
+              "isLate": false,
+              "collectionDelaySeconds": 60,
               "viewsStatus": null
             }
           },
@@ -14094,6 +14106,6 @@
       "targets": {}
     }
   ],
-  "revision": "a64668679789ed02",
-  "updated_at": "2026-12-17T22:37:15+09:00"
+  "revision": "4eab0fde58020c39",
+  "updated_at": "2026-12-17T22:43:15+09:00"
 }
