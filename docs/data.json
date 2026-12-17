@@ -4742,12 +4742,12 @@
           "planned_upload": null,
           "upload": "2026-12-15",
           "post_url": "https://www.instagram.com/reel/Dg9qEggBsd8/",
-          "measured": "2026-12-16",
+          "measured": "2026-12-17",
           "views": null,
-          "likes": 100.0,
-          "comments": 50.0,
-          "shares": 55.0,
-          "saves": 103.0,
+          "likes": 112.0,
+          "comments": 76.0,
+          "shares": 61.0,
+          "saves": 114.0,
           "windows": {
             "24h": {
               "views": null,
@@ -4762,20 +4762,32 @@
               "collectionDelaySeconds": 886,
               "viewsStatus": "reference_missing"
             },
-            "48h": null,
+            "48h": {
+              "views": null,
+              "likes": 112.0,
+              "comments": 76.0,
+              "shares": 61.0,
+              "saves": 114.0,
+              "at": 1797498918829,
+              "viewsAt": null,
+              "metricStatus": {},
+              "isLate": false,
+              "collectionDelaySeconds": 882,
+              "viewsStatus": "reference_missing"
+            },
             "7d": null,
             "14d": null,
             "latest": {
               "views": null,
-              "likes": 100.0,
-              "comments": 50.0,
-              "shares": 55.0,
-              "saves": 103.0,
-              "at": 1797412522698,
+              "likes": 112.0,
+              "comments": 76.0,
+              "shares": 61.0,
+              "saves": 114.0,
+              "at": 1797498918829,
               "viewsAt": null,
               "metricStatus": {},
               "isLate": false,
-              "collectionDelaySeconds": 886,
+              "collectionDelaySeconds": 882,
               "viewsStatus": "reference_missing"
             }
           },
@@ -13904,6 +13916,6 @@
       "targets": {}
     }
   ],
-  "revision": "afc9285e6fc8dd81",
-  "updated_at": "2026-12-17T18:37:15+09:00"
+  "revision": "8371d43e94b7a916",
+  "updated_at": "2026-12-17T18:43:15+09:00"
 }
