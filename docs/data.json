@@ -4891,11 +4891,11 @@
           "planned_upload": null,
           "upload": "2026-12-15",
           "post_url": "https://www.instagram.com/reel/Dg-HGoqtmAl/",
-          "measured": "2026-12-17",
-          "views": 388.0,
-          "likes": 5.0,
+          "measured": "2026-12-18",
+          "views": 392.0,
+          "likes": 6.0,
           "comments": 2.0,
-          "shares": null,
+          "shares": 2.0,
           "saves": null,
           "windows": {
             "24h": {
@@ -4927,16 +4927,16 @@
             "7d": null,
             "14d": null,
             "latest": {
-              "views": 388.0,
-              "likes": 5.0,
+              "views": 392.0,
+              "likes": 6.0,
               "comments": 2.0,
-              "shares": null,
+              "shares": 2.0,
               "saves": null,
-              "at": 1797513318495,
-              "viewsAt": 1797513340701,
+              "at": 1797555961372,
+              "viewsAt": 1797555985624,
               "metricStatus": {},
               "isLate": false,
-              "collectionDelaySeconds": 60,
+              "collectionDelaySeconds": null,
               "viewsStatus": null
             }
           },
@@ -5080,10 +5080,16 @@
           "comments": null,
           "shares": null,
           "saves": null,
-          "windows": {},
-          "revenue": null,
-          "purchases": null,
-          "revenue_window": null,
+          "windows": {
+            "24h": null,
+            "48h": null,
+            "7d": null,
+            "14d": null,
+            "latest": null
+          },
+          "revenue": 37900,
+          "purchases": 1,
+          "revenue_window": "2026-12-17~2026-12-18",
           "source": "live"
         },
         {
@@ -5101,7 +5107,7 @@
           "free": false,
           "price": null,
           "fee_label": "70만 (세전)",
-          "content_cost": null,
+          "content_cost": 707476.0,
           "avg": null,
           "exp_ss": null,
           "shoot": null,
@@ -5109,16 +5115,46 @@
           "planned_upload": null,
           "upload": "2026-12-15",
           "post_url": "https://www.instagram.com/reel/Dg9wv5Fxsd9/",
-          "measured": null,
-          "views": null,
-          "likes": null,
-          "comments": null,
-          "shares": null,
-          "saves": null,
-          "windows": {},
-          "revenue": null,
-          "purchases": null,
-          "revenue_window": null,
+          "measured": "2026-12-18",
+          "views": 13000.0,
+          "likes": 141.0,
+          "comments": 62.0,
+          "shares": 50.0,
+          "saves": 50.0,
+          "windows": {
+            "24h": null,
+            "48h": {
+              "views": 13000.0,
+              "likes": 141.0,
+              "comments": 62.0,
+              "shares": 50.0,
+              "saves": 50.0,
+              "at": 1797555322859,
+              "viewsAt": 1797555361903,
+              "metricStatus": {},
+              "isLate": true,
+              "collectionDelaySeconds": 53786,
+              "viewsStatus": null
+            },
+            "7d": null,
+            "14d": null,
+            "latest": {
+              "views": 13000.0,
+              "likes": 141.0,
+              "comments": 62.0,
+              "shares": 50.0,
+              "saves": 50.0,
+              "at": 1797555322859,
+              "viewsAt": 1797555361903,
+              "metricStatus": {},
+              "isLate": true,
+              "collectionDelaySeconds": 53786,
+              "viewsStatus": null
+            }
+          },
+          "revenue": 0,
+          "purchases": 0,
+          "revenue_window": "2026-12-15~2026-12-18",
           "source": "live"
         },
         {
@@ -14194,6 +14230,6 @@
       "targets": {}
     }
   ],
-  "revision": "1196897a71e75b3b",
-  "updated_at": "2026-12-18T10:11:16+09:00"
+  "revision": "4fa7d03ff623f223",
+  "updated_at": "2026-12-18T10:13:15+09:00"
 }
