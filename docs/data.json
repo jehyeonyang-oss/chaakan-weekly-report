@@ -5342,28 +5342,40 @@
           "upload": "2026-12-17",
           "post_url": "https://www.instagram.com/reel/DhC-6Wsypqt/",
           "measured": "2026-12-18",
-          "views": 3390.0,
-          "likes": null,
-          "comments": null,
-          "shares": null,
-          "saves": null,
+          "views": null,
+          "likes": 60.0,
+          "comments": 61.0,
+          "shares": 26.0,
+          "saves": 10.0,
           "windows": {
-            "24h": null,
+            "24h": {
+              "views": null,
+              "likes": 60.0,
+              "comments": 61.0,
+              "shares": 26.0,
+              "saves": 10.0,
+              "at": 1797605719694,
+              "viewsAt": null,
+              "metricStatus": {},
+              "isLate": true,
+              "collectionDelaySeconds": 15353,
+              "viewsStatus": "reference_missing"
+            },
             "48h": null,
             "7d": null,
             "14d": null,
             "latest": {
-              "views": 3390.0,
-              "likes": null,
-              "comments": null,
-              "shares": null,
-              "saves": null,
-              "at": 1797581233827,
+              "views": null,
+              "likes": 60.0,
+              "comments": 61.0,
+              "shares": 26.0,
+              "saves": 10.0,
+              "at": 1797605719694,
               "viewsAt": null,
               "metricStatus": {},
-              "isLate": false,
-              "collectionDelaySeconds": null,
-              "viewsStatus": null
+              "isLate": true,
+              "collectionDelaySeconds": 15353,
+              "viewsStatus": "reference_missing"
             }
           },
           "revenue": 0,
@@ -12915,7 +12927,7 @@
       "source_state": "ok",
       "source_message": "",
       "source_at": "2026-12-18T21:36:07+09:00",
-      "fetched_at": "2026-12-18T14:57:18.053Z",
+      "fetched_at": "2026-12-18T15:13:18.151Z",
       "cost_basis": "marketing_source"
     },
     {
@@ -14444,6 +14456,6 @@
       "targets": {}
     }
   ],
-  "revision": "6d33ad786b62f6d6",
-  "updated_at": "2026-12-19T00:01:15+09:00"
+  "revision": "d2eea8a8690ac995",
+  "updated_at": "2026-12-19T00:13:15+09:00"
 }
