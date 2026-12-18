@@ -5172,7 +5172,7 @@
           "free": false,
           "price": 200000.0,
           "fee_label": "20만",
-          "content_cost": null,
+          "content_cost": 207476.0,
           "avg": null,
           "exp_ss": null,
           "shoot": null,
@@ -5186,10 +5186,16 @@
           "comments": null,
           "shares": null,
           "saves": null,
-          "windows": {},
-          "revenue": null,
-          "purchases": null,
-          "revenue_window": null,
+          "windows": {
+            "24h": null,
+            "48h": null,
+            "7d": null,
+            "14d": null,
+            "latest": null
+          },
+          "revenue": 0,
+          "purchases": 0,
+          "revenue_window": "2026-12-17~2026-12-18",
           "source": "live"
         },
         {
@@ -5207,7 +5213,7 @@
           "free": false,
           "price": 400000.0,
           "fee_label": "40만",
-          "content_cost": null,
+          "content_cost": 406860.0,
           "avg": null,
           "exp_ss": null,
           "shoot": null,
@@ -5221,10 +5227,16 @@
           "comments": null,
           "shares": null,
           "saves": null,
-          "windows": {},
-          "revenue": null,
-          "purchases": null,
-          "revenue_window": null,
+          "windows": {
+            "24h": null,
+            "48h": null,
+            "7d": null,
+            "14d": null,
+            "latest": null
+          },
+          "revenue": 0,
+          "purchases": 0,
+          "revenue_window": "2026-12-17~2026-12-18",
           "source": "live"
         },
         {
@@ -14300,6 +14312,6 @@
       "targets": {}
     }
   ],
-  "revision": "db10e33b81384191",
-  "updated_at": "2026-12-18T15:41:15+09:00"
+  "revision": "2cc9de8bd737a678",
+  "updated_at": "2026-12-18T15:47:15+09:00"
 }
