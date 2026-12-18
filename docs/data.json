@@ -5033,8 +5033,8 @@
           "planned_upload": null,
           "upload": "2026-12-16",
           "post_url": "https://www.instagram.com/reel/DhAzwnDMVv2/",
-          "measured": null,
-          "views": null,
+          "measured": "2026-12-18",
+          "views": 1193.0,
           "likes": null,
           "comments": null,
           "shares": null,
@@ -5044,7 +5044,19 @@
             "48h": null,
             "7d": null,
             "14d": null,
-            "latest": null
+            "latest": {
+              "views": 1193.0,
+              "likes": null,
+              "comments": null,
+              "shares": null,
+              "saves": null,
+              "at": 1797581207879,
+              "viewsAt": null,
+              "metricStatus": {},
+              "isLate": false,
+              "collectionDelaySeconds": null,
+              "viewsStatus": null
+            }
           },
           "revenue": 0,
           "purchases": 0,
@@ -5074,8 +5086,8 @@
           "planned_upload": null,
           "upload": "2026-12-17",
           "post_url": "https://www.instagram.com/reel/DhDDZOxTG6A/",
-          "measured": null,
-          "views": null,
+          "measured": "2026-12-18",
+          "views": 6207.0,
           "likes": null,
           "comments": null,
           "shares": null,
@@ -5085,7 +5097,19 @@
             "48h": null,
             "7d": null,
             "14d": null,
-            "latest": null
+            "latest": {
+              "views": 6207.0,
+              "likes": null,
+              "comments": null,
+              "shares": null,
+              "saves": null,
+              "at": 1797581156534,
+              "viewsAt": null,
+              "metricStatus": {},
+              "isLate": false,
+              "collectionDelaySeconds": null,
+              "viewsStatus": null
+            }
           },
           "revenue": 37900,
           "purchases": 1,
@@ -5180,8 +5204,8 @@
           "planned_upload": null,
           "upload": "2026-12-17",
           "post_url": "https://www.instagram.com/reel/DhDKR6Bij73/",
-          "measured": null,
-          "views": null,
+          "measured": "2026-12-18",
+          "views": 2920.0,
           "likes": null,
           "comments": null,
           "shares": null,
@@ -5191,7 +5215,19 @@
             "48h": null,
             "7d": null,
             "14d": null,
-            "latest": null
+            "latest": {
+              "views": 2920.0,
+              "likes": null,
+              "comments": null,
+              "shares": null,
+              "saves": null,
+              "at": 1797581182202,
+              "viewsAt": null,
+              "metricStatus": {},
+              "isLate": false,
+              "collectionDelaySeconds": null,
+              "viewsStatus": null
+            }
           },
           "revenue": 0,
           "purchases": 0,
@@ -5221,8 +5257,8 @@
           "planned_upload": null,
           "upload": "2026-12-17",
           "post_url": "https://www.instagram.com/reel/DhC-6Wsypqt/",
-          "measured": null,
-          "views": null,
+          "measured": "2026-12-18",
+          "views": 3390.0,
           "likes": null,
           "comments": null,
           "shares": null,
@@ -5232,7 +5268,19 @@
             "48h": null,
             "7d": null,
             "14d": null,
-            "latest": null
+            "latest": {
+              "views": 3390.0,
+              "likes": null,
+              "comments": null,
+              "shares": null,
+              "saves": null,
+              "at": 1797581233827,
+              "viewsAt": null,
+              "metricStatus": {},
+              "isLate": false,
+              "collectionDelaySeconds": null,
+              "viewsStatus": null
+            }
           },
           "revenue": 0,
           "purchases": 0,
@@ -12783,7 +12831,7 @@
       "source_state": "ok",
       "source_message": "",
       "source_at": "2026-12-18T13:57:36+09:00",
-      "fetched_at": "2026-12-18T08:01:18.717Z",
+      "fetched_at": "2026-12-18T08:17:19.710Z",
       "cost_basis": "marketing_source"
     },
     {
@@ -14312,6 +14360,6 @@
       "targets": {}
     }
   ],
-  "revision": "2b77d01918ef0027",
-  "updated_at": "2026-12-18T17:15:16+09:00"
+  "revision": "b146df4e0ac3cb5a",
+  "updated_at": "2026-12-18T17:17:16+09:00"
 }
