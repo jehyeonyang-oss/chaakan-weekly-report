@@ -5066,7 +5066,7 @@
           "free": false,
           "price": null,
           "fee_label": "80만 (세전)",
-          "content_cost": null,
+          "content_cost": 800000.0,
           "avg": null,
           "exp_ss": null,
           "shoot": null,
@@ -14230,6 +14230,6 @@
       "targets": {}
     }
   ],
-  "revision": "e00432cd10e4f653",
-  "updated_at": "2026-12-18T14:37:15+09:00"
+  "revision": "d47b96fb0c5020f0",
+  "updated_at": "2026-12-18T14:45:15+09:00"
 }
