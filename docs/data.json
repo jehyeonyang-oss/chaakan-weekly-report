@@ -3,7 +3,7 @@
     {
       "slug": "content",
       "name": "콘텐츠기획",
-      "asof": "2026-12-18",
+      "asof": "2026-12-19",
       "period": "",
       "people": [
         {
@@ -5727,13 +5727,13 @@
       "targets": {},
       "store_ads": [],
       "source_url": "https://jehyeonyang-oss.github.io/chaakan-creator-guide/edit-status/",
-      "source_at": "2026-12-18T14:20:03.967657+00:00",
+      "source_at": "2026-12-18T14:56:46.436428+00:00",
       "source_state": "ok"
     },
     {
       "slug": "marketing",
       "name": "마케팅",
-      "asof": "2026-12-18",
+      "asof": "2026-12-19",
       "period": "원본 전체 기간 누적",
       "people": [
         {
@@ -12922,7 +12922,7 @@
       "slug": "overseas",
       "name": "해외시딩",
       "sheet_url": "https://docs.google.com/spreadsheets/d/1qZ0Goun7uHdukWa1xFqyikBRWuVf5zxNjeZq-KPUvSY/edit",
-      "asof": "2026-12-18",
+      "asof": "2026-12-19",
       "period": "",
       "people": [
         {
@@ -14444,6 +14444,6 @@
       "targets": {}
     }
   ],
-  "revision": "f22eab0cbfc7ab9a",
-  "updated_at": "2026-12-18T23:57:15+09:00"
+  "revision": "6d33ad786b62f6d6",
+  "updated_at": "2026-12-19T00:01:15+09:00"
 }
