@@ -4429,8 +4429,8 @@
               "viewsStatus": null
             }
           },
-          "revenue": 120880,
-          "purchases": 3,
+          "revenue": 152600,
+          "purchases": 4,
           "revenue_window": "2026-12-15~2026-12-19",
           "source": "live"
         },
@@ -14471,6 +14471,6 @@
       "targets": {}
     }
   ],
-  "revision": "28678be1d574ac58",
-  "updated_at": "2026-12-19T14:05:15+09:00"
+  "revision": "c222cd5aa3f6b451",
+  "updated_at": "2026-12-19T14:15:15+09:00"
 }
