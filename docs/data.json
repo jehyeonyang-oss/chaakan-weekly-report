@@ -2809,12 +2809,12 @@
           "planned_upload": null,
           "upload": "2026-12-05",
           "post_url": "https://www.instagram.com/reel/DgkD5LYTyXw/",
-          "measured": "2026-12-12",
-          "views": 23000.0,
-          "likes": 79.0,
-          "comments": 75.0,
-          "shares": 72.0,
-          "saves": 104.0,
+          "measured": "2026-12-19",
+          "views": 58000.0,
+          "likes": 107.0,
+          "comments": 91.0,
+          "shares": 118.0,
+          "saves": 110.0,
           "windows": {
             "24h": {
               "views": null,
@@ -2855,18 +2855,30 @@
               "collectionDelaySeconds": 261,
               "viewsStatus": null
             },
-            "14d": null,
-            "latest": {
-              "views": 23000.0,
-              "likes": 79.0,
-              "comments": 75.0,
-              "shares": 72.0,
-              "saves": 104.0,
-              "at": 1797071420987,
-              "viewsAt": 1797071462858,
+            "14d": {
+              "views": 58000.0,
+              "likes": 107.0,
+              "comments": 91.0,
+              "shares": 118.0,
+              "saves": 110.0,
+              "at": 1797677421942,
+              "viewsAt": 1797677445882,
               "metricStatus": {},
               "isLate": false,
-              "collectionDelaySeconds": 261,
+              "collectionDelaySeconds": 1462,
+              "viewsStatus": null
+            },
+            "latest": {
+              "views": 58000.0,
+              "likes": 107.0,
+              "comments": 91.0,
+              "shares": 118.0,
+              "saves": 110.0,
+              "at": 1797677421942,
+              "viewsAt": 1797677445882,
+              "metricStatus": {},
+              "isLate": false,
+              "collectionDelaySeconds": 1462,
               "viewsStatus": null
             }
           },
@@ -5380,9 +5392,9 @@
           "planned_upload": null,
           "upload": "2026-12-17",
           "post_url": "https://www.instagram.com/reel/DhC-6Wsypqt/",
-          "measured": "2026-12-18",
+          "measured": "2026-12-19",
           "views": null,
-          "likes": 60.0,
+          "likes": 61.0,
           "comments": 61.0,
           "shares": 26.0,
           "saves": 10.0,
@@ -5400,20 +5412,32 @@
               "collectionDelaySeconds": 15353,
               "viewsStatus": "reference_missing"
             },
-            "48h": null,
+            "48h": {
+              "views": null,
+              "likes": 61.0,
+              "comments": 61.0,
+              "shares": 26.0,
+              "saves": 10.0,
+              "at": 1797677420965,
+              "viewsAt": null,
+              "metricStatus": {},
+              "isLate": false,
+              "collectionDelaySeconds": 654,
+              "viewsStatus": "reference_missing"
+            },
             "7d": null,
             "14d": null,
             "latest": {
               "views": null,
-              "likes": 60.0,
+              "likes": 61.0,
               "comments": 61.0,
               "shares": 26.0,
               "saves": 10.0,
-              "at": 1797605719694,
+              "at": 1797677420965,
               "viewsAt": null,
               "metricStatus": {},
-              "isLate": true,
-              "collectionDelaySeconds": 15353,
+              "isLate": false,
+              "collectionDelaySeconds": 654,
               "viewsStatus": "reference_missing"
             }
           },
@@ -14495,6 +14519,6 @@
       "targets": {}
     }
   ],
-  "revision": "80a5e24e5a9d1e5f",
-  "updated_at": "2026-12-19T20:13:15+09:00"
+  "revision": "b0f9403853d1d8d9",
+  "updated_at": "2026-12-19T20:15:15+09:00"
 }
