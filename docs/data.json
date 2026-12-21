@@ -5936,7 +5936,7 @@
       "targets": {},
       "store_ads": [],
       "source_url": "https://jehyeonyang-oss.github.io/chaakan-creator-guide/edit-status/",
-      "source_at": "2026-12-21T11:21:38.356686+00:00",
+      "source_at": "2026-12-21T11:21:56.439149+00:00",
       "source_state": "ok"
     },
     {
@@ -13124,7 +13124,7 @@
       "source_state": "ok",
       "source_message": "",
       "source_at": "2026-12-21T17:42:34+09:00",
-      "fetched_at": "2026-12-21T11:13:18.470Z",
+      "fetched_at": "2026-12-21T11:29:17.955Z",
       "cost_basis": "marketing_source"
     },
     {
@@ -14653,6 +14653,6 @@
       "targets": {}
     }
   ],
-  "revision": "9081c1e78912b702",
-  "updated_at": "2026-12-21T20:25:15+09:00"
+  "revision": "1f12429d3392611e",
+  "updated_at": "2026-12-21T20:29:14+09:00"
 }
