@@ -4348,12 +4348,12 @@
           "planned_upload": null,
           "upload": "2026-12-14",
           "post_url": "https://www.instagram.com/p/Dg7U39oSHvE/",
-          "measured": "2026-12-17",
-          "views": 28000.0,
-          "likes": null,
-          "comments": 246.0,
+          "measured": "2026-12-21",
+          "views": null,
+          "likes": 183.0,
+          "comments": 287.0,
           "shares": null,
-          "saves": 323.0,
+          "saves": 356.0,
           "windows": {
             "24h": {
               "views": null,
@@ -4381,24 +4381,36 @@
               "collectionDelaySeconds": 47691,
               "viewsStatus": null
             },
-            "7d": null,
+            "7d": {
+              "views": null,
+              "likes": 183.0,
+              "comments": 287.0,
+              "shares": null,
+              "saves": 356.0,
+              "at": 1797852020061,
+              "viewsAt": null,
+              "metricStatus": {},
+              "isLate": false,
+              "collectionDelaySeconds": 145,
+              "viewsStatus": "target_not_verified_in_bounded_grid"
+            },
             "14d": null,
             "latest": {
-              "views": 28000.0,
-              "likes": null,
-              "comments": 246.0,
+              "views": null,
+              "likes": 183.0,
+              "comments": 287.0,
               "shares": null,
-              "saves": 323.0,
-              "at": 1797467566138,
-              "viewsAt": 1797467590059,
+              "saves": 356.0,
+              "at": 1797852020061,
+              "viewsAt": null,
               "metricStatus": {},
-              "isLate": true,
-              "collectionDelaySeconds": 47691,
-              "viewsStatus": null
+              "isLate": false,
+              "collectionDelaySeconds": 145,
+              "viewsStatus": "target_not_verified_in_bounded_grid"
             }
           },
-          "revenue": 0,
-          "purchases": 0,
+          "revenue": 34304,
+          "purchases": 1,
           "revenue_window": "2026-12-14~2026-12-21",
           "source": "live"
         },
@@ -14653,6 +14665,6 @@
       "targets": {}
     }
   ],
-  "revision": "7fc510a8344f8b7c",
-  "updated_at": "2026-12-21T20:45:15+09:00"
+  "revision": "645715f85bf7291f",
+  "updated_at": "2026-12-21T20:47:14+09:00"
 }
