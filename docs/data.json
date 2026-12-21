@@ -4656,12 +4656,12 @@
           "planned_upload": null,
           "upload": "2026-12-14",
           "post_url": "https://www.instagram.com/reel/Dg7Guyhy1pC/",
-          "measured": "2026-12-16",
-          "views": 29000.0,
+          "measured": "2026-12-21",
+          "views": 32000.0,
           "likes": null,
-          "comments": 34.0,
-          "shares": 41.0,
-          "saves": 48.0,
+          "comments": 46.0,
+          "shares": 56.0,
+          "saves": 53.0,
           "windows": {
             "24h": {
               "views": 29000.0,
@@ -4689,19 +4689,31 @@
               "collectionDelaySeconds": 323,
               "viewsStatus": null
             },
-            "7d": null,
-            "14d": null,
-            "latest": {
-              "views": 29000.0,
+            "7d": {
+              "views": 32000.0,
               "likes": null,
-              "comments": 34.0,
-              "shares": 41.0,
-              "saves": 48.0,
-              "at": 1797412823088,
-              "viewsAt": 1797412848219,
+              "comments": 46.0,
+              "shares": 56.0,
+              "saves": 53.0,
+              "at": 1797844820173,
+              "viewsAt": 1797844844580,
               "metricStatus": {},
               "isLate": false,
-              "collectionDelaySeconds": 323,
+              "collectionDelaySeconds": 320,
+              "viewsStatus": null
+            },
+            "14d": null,
+            "latest": {
+              "views": 32000.0,
+              "likes": null,
+              "comments": 46.0,
+              "shares": 56.0,
+              "saves": 53.0,
+              "at": 1797844820173,
+              "viewsAt": 1797844844580,
+              "metricStatus": {},
+              "isLate": false,
+              "collectionDelaySeconds": 320,
               "viewsStatus": null
             }
           },
@@ -14641,6 +14653,6 @@
       "targets": {}
     }
   ],
-  "revision": "c31d4625c2031ddc",
-  "updated_at": "2026-12-21T18:37:15+09:00"
+  "revision": "ded7c197ff009b37",
+  "updated_at": "2026-12-21T18:45:15+09:00"
 }
