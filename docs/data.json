@@ -5492,12 +5492,12 @@
           "planned_upload": null,
           "upload": "2026-12-15",
           "post_url": "https://www.instagram.com/reel/Dg9wv5Fxsd9/",
-          "measured": "2026-12-18",
-          "views": 13000.0,
-          "likes": 141.0,
-          "comments": 62.0,
-          "shares": 50.0,
-          "saves": 50.0,
+          "measured": "2026-12-22",
+          "views": 32000.0,
+          "likes": 223.0,
+          "comments": 83.0,
+          "shares": 93.0,
+          "saves": 67.0,
           "windows": {
             "24h": null,
             "48h": {
@@ -5513,19 +5513,31 @@
               "collectionDelaySeconds": 53786,
               "viewsStatus": null
             },
-            "7d": null,
+            "7d": {
+              "views": 32000.0,
+              "likes": 223.0,
+              "comments": 83.0,
+              "shares": 93.0,
+              "saves": 67.0,
+              "at": 1797934518633,
+              "viewsAt": 1797934541423,
+              "metricStatus": {},
+              "isLate": false,
+              "collectionDelaySeconds": 982,
+              "viewsStatus": null
+            },
             "14d": null,
             "latest": {
-              "views": 13000.0,
-              "likes": 141.0,
-              "comments": 62.0,
-              "shares": 50.0,
-              "saves": 50.0,
-              "at": 1797555322859,
-              "viewsAt": 1797555361903,
+              "views": 32000.0,
+              "likes": 223.0,
+              "comments": 83.0,
+              "shares": 93.0,
+              "saves": 67.0,
+              "at": 1797934518633,
+              "viewsAt": 1797934541423,
               "metricStatus": {},
-              "isLate": true,
-              "collectionDelaySeconds": 53786,
+              "isLate": false,
+              "collectionDelaySeconds": 982,
               "viewsStatus": null
             }
           },
@@ -14891,6 +14903,6 @@
       "targets": {}
     }
   ],
-  "revision": "c1160e251290545b",
-  "updated_at": "2026-12-22T19:41:14+09:00"
+  "revision": "2df5026e6c4199ce",
+  "updated_at": "2026-12-22T19:45:14+09:00"
 }
