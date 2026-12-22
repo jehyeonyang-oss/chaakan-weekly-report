@@ -2255,7 +2255,7 @@
           "planned_upload": null,
           "upload": "2026-11-14",
           "post_url": "https://www.instagram.com/p/DfuHSxBGIJ7/",
-          "measured": "2026-12-21",
+          "measured": "2026-12-22",
           "views": null,
           "likes": null,
           "comments": 2.0,
@@ -2269,7 +2269,7 @@
               "comments": 2.0,
               "shares": null,
               "saves": null,
-              "at": 1797842435231,
+              "at": 1797928833385,
               "viewsAt": null,
               "metricStatus": {},
               "isLate": false,
@@ -2308,7 +2308,7 @@
               "comments": 2.0,
               "shares": null,
               "saves": null,
-              "at": 1797842435231,
+              "at": 1797928833385,
               "viewsAt": null,
               "metricStatus": {},
               "isLate": false,
@@ -3227,10 +3227,10 @@
           "planned_upload": null,
           "upload": "2026-12-08",
           "post_url": "https://www.instagram.com/reel/DgrhqBhvuAR/",
-          "measured": "2026-12-15",
-          "views": 1354.0,
-          "likes": 14.0,
-          "comments": null,
+          "measured": "2026-12-22",
+          "views": 1493.0,
+          "likes": 23.0,
+          "comments": 1.0,
           "shares": 5.0,
           "saves": 7.0,
           "windows": {
@@ -3273,18 +3273,30 @@
               "collectionDelaySeconds": 876,
               "viewsStatus": null
             },
-            "14d": null,
-            "latest": {
-              "views": 1354.0,
-              "likes": 14.0,
-              "comments": null,
+            "14d": {
+              "views": 1493.0,
+              "likes": 23.0,
+              "comments": 1.0,
               "shares": 5.0,
               "saves": 7.0,
-              "at": 1797322521240,
-              "viewsAt": 1797322545003,
+              "at": 1797927320696,
+              "viewsAt": 1797927346076,
               "metricStatus": {},
               "isLate": false,
-              "collectionDelaySeconds": 876,
+              "collectionDelaySeconds": 875,
+              "viewsStatus": null
+            },
+            "latest": {
+              "views": 1493.0,
+              "likes": 23.0,
+              "comments": 1.0,
+              "shares": 5.0,
+              "saves": 7.0,
+              "at": 1797927320696,
+              "viewsAt": 1797927346076,
+              "metricStatus": {},
+              "isLate": false,
+              "collectionDelaySeconds": 875,
               "viewsStatus": null
             }
           },
@@ -14807,6 +14819,6 @@
       "targets": {}
     }
   ],
-  "revision": "c005f5c6b1628e12",
-  "updated_at": "2026-12-22T17:45:15+09:00"
+  "revision": "b43b1df90d177e39",
+  "updated_at": "2026-12-22T17:47:16+09:00"
 }
