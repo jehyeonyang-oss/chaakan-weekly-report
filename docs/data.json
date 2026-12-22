@@ -5614,8 +5614,8 @@
           "country": "한국",
           "channel": "인스타그램",
           "group": "한국",
-          "status": "영상초안",
-          "stage": "⑥",
+          "status": "게시완료",
+          "stage": "⑦",
           "free": false,
           "price": 200000.0,
           "fee_label": "20만",
@@ -5625,8 +5625,8 @@
           "shoot": null,
           "store": "",
           "planned_upload": null,
-          "upload": null,
-          "post_url": "",
+          "upload": "2026-12-21",
+          "post_url": "https://www.instagram.com/reel/DhNLIdThDx5/",
           "measured": null,
           "views": null,
           "likes": null,
@@ -5649,8 +5649,8 @@
           "country": "한국",
           "channel": "인스타그램",
           "group": "한국",
-          "status": "영상초안",
-          "stage": "⑥",
+          "status": "게시완료",
+          "stage": "⑦",
           "free": false,
           "price": 550000.0,
           "fee_label": "55만",
@@ -5660,8 +5660,8 @@
           "shoot": null,
           "store": "",
           "planned_upload": null,
-          "upload": null,
-          "post_url": "",
+          "upload": "2026-12-20",
+          "post_url": "https://www.instagram.com/reel/DhImANTIXFO/",
           "measured": null,
           "views": null,
           "likes": null,
@@ -6030,7 +6030,7 @@
       "targets": {},
       "store_ads": [],
       "source_url": "https://jehyeonyang-oss.github.io/chaakan-creator-guide/edit-status/",
-      "source_at": "2026-12-22T00:44:55.487493+00:00",
+      "source_at": "2026-12-22T00:45:57.515304+00:00",
       "source_state": "ok"
     },
     {
@@ -14747,6 +14747,6 @@
       "targets": {}
     }
   ],
-  "revision": "c4f85e83eaa9e8cd",
-  "updated_at": "2026-12-22T09:49:15+09:00"
+  "revision": "45900582e231ad6e",
+  "updated_at": "2026-12-22T09:51:15+09:00"
 }
