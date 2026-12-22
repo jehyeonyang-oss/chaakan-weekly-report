@@ -5220,11 +5220,11 @@
           "planned_upload": null,
           "upload": "2026-12-15",
           "post_url": "https://www.instagram.com/reel/Dg-HGoqtmAl/",
-          "measured": "2026-12-18",
-          "views": 392.0,
-          "likes": 6.0,
-          "comments": 2.0,
-          "shares": 2.0,
+          "measured": "2026-12-22",
+          "views": 469.0,
+          "likes": 10.0,
+          "comments": 5.0,
+          "shares": 3.0,
           "saves": null,
           "windows": {
             "24h": {
@@ -5253,19 +5253,31 @@
               "collectionDelaySeconds": 60,
               "viewsStatus": null
             },
-            "7d": null,
-            "14d": null,
-            "latest": {
-              "views": 392.0,
-              "likes": 6.0,
-              "comments": 2.0,
-              "shares": 2.0,
+            "7d": {
+              "views": 469.0,
+              "likes": 10.0,
+              "comments": 5.0,
+              "shares": 3.0,
               "saves": null,
-              "at": 1797555961372,
-              "viewsAt": 1797555985624,
+              "at": 1797945319027,
+              "viewsAt": 1797945342057,
               "metricStatus": {},
               "isLate": false,
-              "collectionDelaySeconds": null,
+              "collectionDelaySeconds": 61,
+              "viewsStatus": null
+            },
+            "14d": null,
+            "latest": {
+              "views": 469.0,
+              "likes": 10.0,
+              "comments": 5.0,
+              "shares": 3.0,
+              "saves": null,
+              "at": 1797945319027,
+              "viewsAt": 1797945342057,
+              "metricStatus": {},
+              "isLate": false,
+              "collectionDelaySeconds": 61,
               "viewsStatus": null
             }
           },
@@ -14927,6 +14939,6 @@
       "targets": {}
     }
   ],
-  "revision": "eb5c2a0e867f9e7c",
-  "updated_at": "2026-12-22T22:37:15+09:00"
+  "revision": "07c32f7fb9bc37d8",
+  "updated_at": "2026-12-22T22:45:15+09:00"
 }
