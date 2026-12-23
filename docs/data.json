@@ -3728,7 +3728,7 @@
               "metricStatus": {},
               "isLate": true,
               "collectionDelaySeconds": 14132,
-              "viewsStatus": "reference_missing"
+              "viewsStatus": "done"
             },
             "14d": null,
             "latest": {
@@ -3742,7 +3742,7 @@
               "metricStatus": {},
               "isLate": true,
               "collectionDelaySeconds": 14132,
-              "viewsStatus": "reference_missing"
+              "viewsStatus": "done"
             }
           },
           "revenue": 0,
@@ -3906,7 +3906,7 @@
               "metricStatus": {},
               "isLate": false,
               "collectionDelaySeconds": 861,
-              "viewsStatus": "reference_missing"
+              "viewsStatus": "done"
             },
             "14d": null,
             "latest": {
@@ -3920,7 +3920,7 @@
               "metricStatus": {},
               "isLate": false,
               "collectionDelaySeconds": 861,
-              "viewsStatus": "reference_missing"
+              "viewsStatus": "done"
             }
           },
           "revenue": 0,
@@ -4084,7 +4084,7 @@
               "metricStatus": {},
               "isLate": false,
               "collectionDelaySeconds": 1519,
-              "viewsStatus": "reference_missing"
+              "viewsStatus": "done"
             },
             "14d": null,
             "latest": {
@@ -4098,7 +4098,7 @@
               "metricStatus": {},
               "isLate": false,
               "collectionDelaySeconds": 1519,
-              "viewsStatus": "reference_missing"
+              "viewsStatus": "done"
             }
           },
           "revenue": 35900,
@@ -4428,7 +4428,7 @@
               "metricStatus": {},
               "isLate": false,
               "collectionDelaySeconds": 145,
-              "viewsStatus": "target_not_verified_in_bounded_grid"
+              "viewsStatus": "done"
             },
             "14d": null,
             "latest": {
@@ -4442,7 +4442,7 @@
               "metricStatus": {},
               "isLate": false,
               "collectionDelaySeconds": 145,
-              "viewsStatus": "target_not_verified_in_bounded_grid"
+              "viewsStatus": "done"
             }
           },
           "revenue": 34304,
@@ -4695,7 +4695,7 @@
               "metricStatus": {},
               "isLate": false,
               "collectionDelaySeconds": 522,
-              "viewsStatus": "reference_missing"
+              "viewsStatus": "done"
             },
             "14d": null,
             "latest": {
@@ -4709,7 +4709,7 @@
               "metricStatus": {},
               "isLate": false,
               "collectionDelaySeconds": 522,
-              "viewsStatus": "reference_missing"
+              "viewsStatus": "done"
             }
           },
           "revenue": 0,
@@ -5482,7 +5482,7 @@
               "metricStatus": {},
               "isLate": true,
               "collectionDelaySeconds": 10241,
-              "viewsStatus": "reference_missing"
+              "viewsStatus": "done"
             },
             "7d": null,
             "14d": null,
@@ -5497,7 +5497,7 @@
               "metricStatus": {},
               "isLate": true,
               "collectionDelaySeconds": 10241,
-              "viewsStatus": "reference_missing"
+              "viewsStatus": "done"
             }
           },
           "revenue": 37900,
@@ -5713,7 +5713,7 @@
               "metricStatus": {},
               "isLate": false,
               "collectionDelaySeconds": 654,
-              "viewsStatus": "reference_missing"
+              "viewsStatus": "done"
             },
             "7d": null,
             "14d": null,
@@ -5728,7 +5728,7 @@
               "metricStatus": {},
               "isLate": false,
               "collectionDelaySeconds": 654,
-              "viewsStatus": "reference_missing"
+              "viewsStatus": "done"
             }
           },
           "revenue": 0,
@@ -14992,6 +14992,6 @@
       "targets": {}
     }
   ],
-  "revision": "a02a28559189fbf4",
-  "updated_at": "2026-12-23T18:07:16+09:00"
+  "revision": "529cc2315ae60c30",
+  "updated_at": "2026-12-23T18:19:15+09:00"
 }
