@@ -5398,8 +5398,8 @@
           "planned_upload": null,
           "upload": "2026-12-16",
           "post_url": "https://www.instagram.com/reel/DhAzwnDMVv2/",
-          "measured": "2026-12-21",
-          "views": 1287.0,
+          "measured": "2026-12-23",
+          "views": 1362.0,
           "likes": null,
           "comments": null,
           "shares": null,
@@ -5419,19 +5419,31 @@
               "collectionDelaySeconds": 66125,
               "viewsStatus": null
             },
-            "7d": null,
-            "14d": null,
-            "latest": {
-              "views": 1287.0,
+            "7d": {
+              "views": 1362.0,
               "likes": null,
               "comments": null,
               "shares": null,
               "saves": null,
-              "at": 1797840433382,
-              "viewsAt": null,
+              "at": 1798035918157,
+              "viewsAt": 1798035958968,
               "metricStatus": {},
               "isLate": false,
-              "collectionDelaySeconds": null,
+              "collectionDelaySeconds": 118,
+              "viewsStatus": null
+            },
+            "14d": null,
+            "latest": {
+              "views": 1362.0,
+              "likes": null,
+              "comments": null,
+              "shares": null,
+              "saves": null,
+              "at": 1798035918157,
+              "viewsAt": 1798035958968,
+              "metricStatus": {},
+              "isLate": false,
+              "collectionDelaySeconds": 118,
               "viewsStatus": null
             }
           },
@@ -15028,6 +15040,6 @@
       "targets": {}
     }
   ],
-  "revision": "1aadc7cfa65d8dcb",
-  "updated_at": "2026-12-23T23:41:15+09:00"
+  "revision": "bb0d798af2acb3a5",
+  "updated_at": "2026-12-23T23:45:15+09:00"
 }
