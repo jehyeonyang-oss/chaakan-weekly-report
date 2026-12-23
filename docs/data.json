@@ -5914,27 +5914,39 @@
           "upload": "2026-12-22",
           "post_url": "https://www.instagram.com/reel/DhP4xgISn9r/",
           "measured": "2026-12-23",
-          "views": 4571.0,
-          "likes": null,
-          "comments": null,
-          "shares": null,
-          "saves": null,
+          "views": 4755.0,
+          "likes": 20.0,
+          "comments": 34.0,
+          "shares": 3.0,
+          "saves": 4.0,
           "windows": {
-            "24h": null,
+            "24h": {
+              "views": 4755.0,
+              "likes": 20.0,
+              "comments": 34.0,
+              "shares": 3.0,
+              "saves": 4.0,
+              "at": 1798024520192,
+              "viewsAt": 1798024544770,
+              "metricStatus": {},
+              "isLate": false,
+              "collectionDelaySeconds": 1069,
+              "viewsStatus": null
+            },
             "48h": null,
             "7d": null,
             "14d": null,
             "latest": {
-              "views": 4571.0,
-              "likes": null,
-              "comments": null,
-              "shares": null,
-              "saves": null,
-              "at": 1798013139441,
-              "viewsAt": null,
+              "views": 4755.0,
+              "likes": 20.0,
+              "comments": 34.0,
+              "shares": 3.0,
+              "saves": 4.0,
+              "at": 1798024520192,
+              "viewsAt": 1798024544770,
               "metricStatus": {},
               "isLate": false,
-              "collectionDelaySeconds": null,
+              "collectionDelaySeconds": 1069,
               "viewsStatus": null
             }
           },
@@ -13487,7 +13499,7 @@
       "source_state": "ok",
       "source_message": "",
       "source_at": "2026-12-23T09:14:13+09:00",
-      "fetched_at": "2026-12-23T11:29:19.010Z",
+      "fetched_at": "2026-12-23T11:45:19.085Z",
       "cost_basis": "marketing_source"
     },
     {
@@ -15016,6 +15028,6 @@
       "targets": {}
     }
   ],
-  "revision": "8580a788da11020c",
-  "updated_at": "2026-12-23T20:29:15+09:00"
+  "revision": "04668dfba7ac0bca",
+  "updated_at": "2026-12-23T20:45:15+09:00"
 }
