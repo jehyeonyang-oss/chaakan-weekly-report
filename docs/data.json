@@ -5881,7 +5881,7 @@
           "free": false,
           "price": 200000.0,
           "fee_label": "20만",
-          "content_cost": null,
+          "content_cost": 207476.0,
           "avg": null,
           "exp_ss": null,
           "shoot": null,
@@ -5895,10 +5895,16 @@
           "comments": null,
           "shares": null,
           "saves": null,
-          "windows": {},
-          "revenue": null,
-          "purchases": null,
-          "revenue_window": null,
+          "windows": {
+            "24h": null,
+            "48h": null,
+            "7d": null,
+            "14d": null,
+            "latest": null
+          },
+          "revenue": 24540,
+          "purchases": 1,
+          "revenue_window": "2026-12-22~2026-12-23",
           "source": "live"
         },
         {
@@ -14974,6 +14980,6 @@
       "targets": {}
     }
   ],
-  "revision": "9fa36a9ffb42e799",
-  "updated_at": "2026-12-23T13:33:15+09:00"
+  "revision": "d9f85ee03ec69f62",
+  "updated_at": "2026-12-23T13:47:15+09:00"
 }
