@@ -5398,8 +5398,8 @@
           "planned_upload": null,
           "upload": "2026-12-16",
           "post_url": "https://www.instagram.com/reel/DhAzwnDMVv2/",
-          "measured": "2026-12-23",
-          "views": 1371.0,
+          "measured": "2026-12-24",
+          "views": 1377.0,
           "likes": null,
           "comments": null,
           "shares": null,
@@ -5434,16 +5434,16 @@
             },
             "14d": null,
             "latest": {
-              "views": 1371.0,
+              "views": 1377.0,
               "likes": null,
               "comments": null,
               "shares": null,
               "saves": null,
-              "at": 1798035918157,
-              "viewsAt": 1798035958968,
+              "at": 1798099740912,
+              "viewsAt": null,
               "metricStatus": {},
               "isLate": false,
-              "collectionDelaySeconds": 118,
+              "collectionDelaySeconds": null,
               "viewsStatus": null
             }
           },
@@ -5990,8 +5990,8 @@
           "planned_upload": null,
           "upload": "2026-12-23",
           "post_url": "https://www.instagram.com/reel/DhSUSWNp8yg/",
-          "measured": null,
-          "views": null,
+          "measured": "2026-12-24",
+          "views": 1441.0,
           "likes": null,
           "comments": null,
           "shares": null,
@@ -6001,7 +6001,19 @@
             "48h": null,
             "7d": null,
             "14d": null,
-            "latest": null
+            "latest": {
+              "views": 1441.0,
+              "likes": null,
+              "comments": null,
+              "shares": null,
+              "saves": null,
+              "at": 1798099522158,
+              "viewsAt": null,
+              "metricStatus": {},
+              "isLate": false,
+              "collectionDelaySeconds": null,
+              "viewsStatus": null
+            }
           },
           "revenue": 0,
           "purchases": 0,
@@ -13552,7 +13564,7 @@
       "source_state": "ok",
       "source_message": "",
       "source_at": "2026-12-24T11:42:34+09:00",
-      "fetched_at": "2026-12-24T08:01:19.277Z",
+      "fetched_at": "2026-12-24T08:17:18.880Z",
       "cost_basis": "marketing_source"
     },
     {
@@ -15081,6 +15093,6 @@
       "targets": {}
     }
   ],
-  "revision": "19a3fcc153872e83",
-  "updated_at": "2026-12-24T17:15:15+09:00"
+  "revision": "4b3c6a57ef0f2ffd",
+  "updated_at": "2026-12-24T17:17:15+09:00"
 }
