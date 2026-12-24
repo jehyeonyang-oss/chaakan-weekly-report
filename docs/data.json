@@ -5310,9 +5310,9 @@
           "upload": "2026-12-16",
           "post_url": "https://www.instagram.com/reel/DhAT3SqPaup/",
           "measured": "2026-12-23",
-          "views": 2243.0,
+          "views": 2259.0,
           "likes": 39.0,
-          "comments": 26.0,
+          "comments": 29.0,
           "shares": 9.0,
           "saves": 15.0,
           "windows": {
@@ -5343,9 +5343,9 @@
               "viewsStatus": null
             },
             "7d": {
-              "views": 2243.0,
+              "views": 2259.0,
               "likes": 39.0,
-              "comments": 26.0,
+              "comments": 29.0,
               "shares": 9.0,
               "saves": 15.0,
               "at": 1798019418999,
@@ -5357,9 +5357,9 @@
             },
             "14d": null,
             "latest": {
-              "views": 2243.0,
+              "views": 2259.0,
               "likes": 39.0,
-              "comments": 26.0,
+              "comments": 29.0,
               "shares": 9.0,
               "saves": 15.0,
               "at": 1798019418999,
@@ -5399,7 +5399,7 @@
           "upload": "2026-12-16",
           "post_url": "https://www.instagram.com/reel/DhAzwnDMVv2/",
           "measured": "2026-12-23",
-          "views": 1362.0,
+          "views": 1371.0,
           "likes": null,
           "comments": null,
           "shares": null,
@@ -5420,7 +5420,7 @@
               "viewsStatus": null
             },
             "7d": {
-              "views": 1362.0,
+              "views": 1371.0,
               "likes": null,
               "comments": null,
               "shares": null,
@@ -5434,7 +5434,7 @@
             },
             "14d": null,
             "latest": {
-              "views": 1362.0,
+              "views": 1371.0,
               "likes": null,
               "comments": null,
               "shares": null,
@@ -5785,8 +5785,8 @@
           "post_url": "https://www.instagram.com/reel/DhNLIdThDx5/",
           "measured": "2026-12-23",
           "views": null,
-          "likes": 29.0,
-          "comments": 60.0,
+          "likes": 31.0,
+          "comments": 62.0,
           "shares": 13.0,
           "saves": 13.0,
           "windows": {
@@ -5805,8 +5805,8 @@
             },
             "48h": {
               "views": null,
-              "likes": 29.0,
-              "comments": 60.0,
+              "likes": 31.0,
+              "comments": 62.0,
               "shares": 13.0,
               "saves": 13.0,
               "at": 1798021219894,
@@ -5820,8 +5820,8 @@
             "14d": null,
             "latest": {
               "views": null,
-              "likes": 29.0,
-              "comments": 60.0,
+              "likes": 31.0,
+              "comments": 62.0,
               "shares": 13.0,
               "saves": 13.0,
               "at": 1798021219894,
@@ -15040,6 +15040,6 @@
       "targets": {}
     }
   ],
-  "revision": "56d0e6a1b42eb2e4",
-  "updated_at": "2026-12-24T10:37:15+09:00"
+  "revision": "498eaa12c3b2ee57",
+  "updated_at": "2026-12-24T10:45:14+09:00"
 }
