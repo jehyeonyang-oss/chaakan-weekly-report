@@ -5982,7 +5982,7 @@
           "free": true,
           "price": null,
           "fee_label": "무가 (제품제공)",
-          "content_cost": null,
+          "content_cost": 6860.0,
           "avg": null,
           "exp_ss": null,
           "shoot": null,
@@ -5996,10 +5996,16 @@
           "comments": null,
           "shares": null,
           "saves": null,
-          "windows": {},
-          "revenue": null,
-          "purchases": null,
-          "revenue_window": null,
+          "windows": {
+            "24h": null,
+            "48h": null,
+            "7d": null,
+            "14d": null,
+            "latest": null
+          },
+          "revenue": 0,
+          "purchases": 0,
+          "revenue_window": "2026-12-23~2026-12-24",
           "source": "live"
         },
         {
@@ -15075,6 +15081,6 @@
       "targets": {}
     }
   ],
-  "revision": "75c6f422037e6577",
-  "updated_at": "2026-12-24T12:13:16+09:00"
+  "revision": "cc3ca3f469b09f98",
+  "updated_at": "2026-12-24T12:15:15+09:00"
 }
