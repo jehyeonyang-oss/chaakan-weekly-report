@@ -4189,12 +4189,12 @@
           "planned_upload": null,
           "upload": "2026-12-11",
           "post_url": "https://www.instagram.com/reel/Dgzrb6zhjAL/",
-          "measured": "2026-12-18",
-          "views": 17000.0,
+          "measured": "2026-12-25",
+          "views": 19000.0,
           "likes": null,
-          "comments": 28.0,
-          "shares": 39.0,
-          "saves": 44.0,
+          "comments": 32.0,
+          "shares": 44.0,
+          "saves": 48.0,
           "windows": {
             "24h": null,
             "48h": {
@@ -4223,18 +4223,30 @@
               "collectionDelaySeconds": 6314,
               "viewsStatus": null
             },
-            "14d": null,
-            "latest": {
-              "views": 17000.0,
+            "14d": {
+              "views": 19000.0,
               "likes": null,
-              "comments": 28.0,
-              "shares": 39.0,
-              "saves": 44.0,
-              "at": 1797601522087,
-              "viewsAt": 1797601545748,
+              "comments": 32.0,
+              "shares": 44.0,
+              "saves": 48.0,
+              "at": 1798200920088,
+              "viewsAt": 1798200958977,
               "metricStatus": {},
-              "isLate": true,
-              "collectionDelaySeconds": 6314,
+              "isLate": false,
+              "collectionDelaySeconds": 912,
+              "viewsStatus": null
+            },
+            "latest": {
+              "views": 19000.0,
+              "likes": null,
+              "comments": 32.0,
+              "shares": 44.0,
+              "saves": 48.0,
+              "at": 1798200920088,
+              "viewsAt": 1798200958977,
+              "metricStatus": {},
+              "isLate": false,
+              "collectionDelaySeconds": 912,
               "viewsStatus": null
             }
           },
@@ -15225,6 +15237,6 @@
       "targets": {}
     }
   ],
-  "revision": "56e6dd53dbb272d5",
-  "updated_at": "2026-12-25T21:33:15+09:00"
+  "revision": "ac3b583997b7e240",
+  "updated_at": "2026-12-25T21:45:14+09:00"
 }
