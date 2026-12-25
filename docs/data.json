@@ -3744,7 +3744,7 @@
           "planned_upload": null,
           "upload": "2026-12-11",
           "post_url": "https://www.instagram.com/reel/DgzchoPMRSr/",
-          "measured": "2026-12-18",
+          "measured": "2026-12-25",
           "views": null,
           "likes": null,
           "comments": 14.0,
@@ -3778,19 +3778,31 @@
               "collectionDelaySeconds": 14132,
               "viewsStatus": "done"
             },
-            "14d": null,
+            "14d": {
+              "views": null,
+              "likes": null,
+              "comments": 14.0,
+              "shares": 3.0,
+              "saves": 7.0,
+              "at": 1798192220377,
+              "viewsAt": null,
+              "metricStatus": {},
+              "isLate": false,
+              "collectionDelaySeconds": 30,
+              "viewsStatus": "reference_missing"
+            },
             "latest": {
               "views": null,
               "likes": null,
               "comments": 14.0,
               "shares": 3.0,
               "saves": 7.0,
-              "at": 1797601522710,
+              "at": 1798192220377,
               "viewsAt": null,
               "metricStatus": {},
-              "isLate": true,
-              "collectionDelaySeconds": 14132,
-              "viewsStatus": "done"
+              "isLate": false,
+              "collectionDelaySeconds": 30,
+              "viewsStatus": "reference_missing"
             }
           },
           "revenue": 0,
@@ -15201,6 +15213,6 @@
       "targets": {}
     }
   ],
-  "revision": "50539aadf070d7f6",
-  "updated_at": "2026-12-25T19:09:15+09:00"
+  "revision": "5c08fd8c3392d263",
+  "updated_at": "2026-12-25T19:15:15+09:00"
 }
