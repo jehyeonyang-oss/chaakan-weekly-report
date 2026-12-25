@@ -3619,12 +3619,12 @@
           "planned_upload": null,
           "upload": "2026-12-11",
           "post_url": "https://www.instagram.com/reel/DgzUqSHvfBD/",
-          "measured": "2026-12-18",
-          "views": 22000.0,
+          "measured": "2026-12-25",
+          "views": 24000.0,
           "likes": 51.0,
-          "comments": 52.0,
-          "shares": 61.0,
-          "saves": 43.0,
+          "comments": 54.0,
+          "shares": 69.0,
+          "saves": 50.0,
           "windows": {
             "24h": {
               "views": 4543.0,
@@ -3665,18 +3665,30 @@
               "collectionDelaySeconds": 258,
               "viewsStatus": null
             },
-            "14d": null,
-            "latest": {
-              "views": 22000.0,
+            "14d": {
+              "views": 24000.0,
               "likes": 51.0,
-              "comments": 52.0,
-              "shares": 61.0,
-              "saves": 43.0,
-              "at": 1797583525095,
-              "viewsAt": 1797583549290,
+              "comments": 54.0,
+              "shares": 69.0,
+              "saves": 50.0,
+              "at": 1798188618574,
+              "viewsAt": 1798188643080,
               "metricStatus": {},
               "isLate": false,
-              "collectionDelaySeconds": 258,
+              "collectionDelaySeconds": 551,
+              "viewsStatus": null
+            },
+            "latest": {
+              "views": 24000.0,
+              "likes": 51.0,
+              "comments": 54.0,
+              "shares": 69.0,
+              "saves": 50.0,
+              "at": 1798188618574,
+              "viewsAt": 1798188643080,
+              "metricStatus": {},
+              "isLate": false,
+              "collectionDelaySeconds": 551,
               "viewsStatus": null
             }
           },
@@ -15165,6 +15177,6 @@
       "targets": {}
     }
   ],
-  "revision": "2a0b0d10b0fb2af9",
-  "updated_at": "2026-12-25T18:05:15+09:00"
+  "revision": "5e04da6c13f730e8",
+  "updated_at": "2026-12-25T18:17:15+09:00"
 }
