@@ -5980,12 +5980,12 @@
           "planned_upload": null,
           "upload": "2026-12-20",
           "post_url": "https://www.instagram.com/reel/DhImANTIXFO/",
-          "measured": "2026-12-22",
-          "views": 7615.0,
-          "likes": 57.0,
-          "comments": 30.0,
+          "measured": "2026-12-27",
+          "views": 8244.0,
+          "likes": 60.0,
+          "comments": 31.0,
           "shares": 65.0,
-          "saves": 21.0,
+          "saves": 23.0,
           "windows": {
             "24h": null,
             "48h": {
@@ -6001,19 +6001,31 @@
               "collectionDelaySeconds": 35079,
               "viewsStatus": null
             },
-            "7d": null,
+            "7d": {
+              "views": 8244.0,
+              "likes": 60.0,
+              "comments": 31.0,
+              "shares": 65.0,
+              "saves": 23.0,
+              "at": 1798297821323,
+              "viewsAt": 1798297862065,
+              "metricStatus": {},
+              "isLate": false,
+              "collectionDelaySeconds": 280,
+              "viewsStatus": null
+            },
             "14d": null,
             "latest": {
-              "views": 7615.0,
-              "likes": 57.0,
-              "comments": 30.0,
+              "views": 8244.0,
+              "likes": 60.0,
+              "comments": 31.0,
               "shares": 65.0,
-              "saves": 21.0,
-              "at": 1797900620599,
-              "viewsAt": 1797900660346,
+              "saves": 23.0,
+              "at": 1798297821323,
+              "viewsAt": 1798297862065,
               "metricStatus": {},
-              "isLate": true,
-              "collectionDelaySeconds": 35079,
+              "isLate": false,
+              "collectionDelaySeconds": 280,
               "viewsStatus": null
             }
           },
@@ -15249,6 +15261,6 @@
       "targets": {}
     }
   ],
-  "revision": "17a88d33d0695b0f",
-  "updated_at": "2026-12-27T00:15:15+09:00"
+  "revision": "05bd68d4238f56f8",
+  "updated_at": "2026-12-27T00:17:15+09:00"
 }
