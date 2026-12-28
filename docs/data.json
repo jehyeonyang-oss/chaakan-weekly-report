@@ -6299,7 +6299,7 @@
           "free": true,
           "price": null,
           "fee_label": "무가 (제품제공)",
-          "content_cost": null,
+          "content_cost": 7476.0,
           "avg": null,
           "exp_ss": null,
           "shoot": null,
@@ -6313,10 +6313,16 @@
           "comments": null,
           "shares": null,
           "saves": null,
-          "windows": {},
-          "revenue": null,
-          "purchases": null,
-          "revenue_window": null,
+          "windows": {
+            "24h": null,
+            "48h": null,
+            "7d": null,
+            "14d": null,
+            "latest": null
+          },
+          "revenue": 0,
+          "purchases": 0,
+          "revenue_window": "2026-12-28~2026-12-29",
           "source": "live"
         },
         {
@@ -6334,7 +6340,7 @@
           "free": false,
           "price": null,
           "fee_label": "15만 (세전)",
-          "content_cost": null,
+          "content_cost": 165596.0,
           "avg": null,
           "exp_ss": null,
           "shoot": null,
@@ -6342,16 +6348,46 @@
           "planned_upload": null,
           "upload": "2026-12-26",
           "post_url": "https://www.instagram.com/reel/DhaJRXhhPWB/",
-          "measured": null,
+          "measured": "2026-12-29",
           "views": null,
-          "likes": null,
-          "comments": null,
-          "shares": null,
-          "saves": null,
-          "windows": {},
-          "revenue": null,
-          "purchases": null,
-          "revenue_window": null,
+          "likes": 72.0,
+          "comments": 4.0,
+          "shares": 9.0,
+          "saves": 11.0,
+          "windows": {
+            "24h": null,
+            "48h": {
+              "views": null,
+              "likes": 72.0,
+              "comments": 4.0,
+              "shares": 9.0,
+              "saves": 11.0,
+              "at": 1798475120035,
+              "viewsAt": null,
+              "metricStatus": {},
+              "isLate": true,
+              "collectionDelaySeconds": 21202,
+              "viewsStatus": "reference_missing"
+            },
+            "7d": null,
+            "14d": null,
+            "latest": {
+              "views": null,
+              "likes": 72.0,
+              "comments": 4.0,
+              "shares": 9.0,
+              "saves": 11.0,
+              "at": 1798475120035,
+              "viewsAt": null,
+              "metricStatus": {},
+              "isLate": true,
+              "collectionDelaySeconds": 21202,
+              "viewsStatus": "reference_missing"
+            }
+          },
+          "revenue": 0,
+          "purchases": 0,
+          "revenue_window": "2026-12-26~2026-12-29",
           "source": "live"
         },
         {
@@ -15427,6 +15463,6 @@
       "targets": {}
     }
   ],
-  "revision": "0d6c29be2dd4235e",
-  "updated_at": "2026-12-29T01:33:15+09:00"
+  "revision": "3ab4a5f88103adcd",
+  "updated_at": "2026-12-29T01:47:15+09:00"
 }
