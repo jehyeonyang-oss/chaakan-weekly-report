@@ -3934,7 +3934,7 @@
           "planned_upload": null,
           "upload": "2026-12-14",
           "post_url": "https://www.instagram.com/reel/Dg7kKyyS5TT/",
-          "measured": "2026-12-21",
+          "measured": "2026-12-28",
           "views": null,
           "likes": null,
           "comments": 20.0,
@@ -3980,19 +3980,31 @@
               "collectionDelaySeconds": 861,
               "viewsStatus": "done"
             },
-            "14d": null,
+            "14d": {
+              "views": null,
+              "likes": null,
+              "comments": 20.0,
+              "shares": null,
+              "saves": 23.0,
+              "at": 1798465518991,
+              "viewsAt": null,
+              "metricStatus": {},
+              "isLate": false,
+              "collectionDelaySeconds": 856,
+              "viewsStatus": "reference_missing"
+            },
             "latest": {
               "views": null,
               "likes": null,
               "comments": 20.0,
               "shares": null,
               "saves": 23.0,
-              "at": 1797860723106,
+              "at": 1798465518991,
               "viewsAt": null,
               "metricStatus": {},
               "isLate": false,
-              "collectionDelaySeconds": 861,
-              "viewsStatus": "done"
+              "collectionDelaySeconds": 856,
+              "viewsStatus": "reference_missing"
             }
           },
           "revenue": 0,
@@ -15345,6 +15357,6 @@
       "targets": {}
     }
   ],
-  "revision": "3d56b76979d15cbb",
-  "updated_at": "2026-12-28T23:09:15+09:00"
+  "revision": "e78e0879e96d4677",
+  "updated_at": "2026-12-28T23:15:16+09:00"
 }
