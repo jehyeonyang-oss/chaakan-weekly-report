@@ -5270,12 +5270,12 @@
           "planned_upload": null,
           "upload": "2026-12-15",
           "post_url": "https://www.instagram.com/reel/Dg93--hvnXk/",
-          "measured": "2026-12-22",
-          "views": 7527.0,
-          "likes": 57.0,
-          "comments": 55.0,
-          "shares": 68.0,
-          "saves": 29.0,
+          "measured": "2026-12-29",
+          "views": 8003.0,
+          "likes": 62.0,
+          "comments": 57.0,
+          "shares": 71.0,
+          "saves": 32.0,
           "windows": {
             "24h": {
               "views": 6729.0,
@@ -5316,18 +5316,30 @@
               "collectionDelaySeconds": 722,
               "viewsStatus": null
             },
-            "14d": null,
-            "latest": {
-              "views": 7527.0,
-              "likes": 57.0,
-              "comments": 55.0,
-              "shares": 68.0,
-              "saves": 29.0,
-              "at": 1797938118912,
-              "viewsAt": 1797938143264,
+            "14d": {
+              "views": 8003.0,
+              "likes": 62.0,
+              "comments": 57.0,
+              "shares": 71.0,
+              "saves": 32.0,
+              "at": 1798543219176,
+              "viewsAt": 1798543243286,
               "metricStatus": {},
               "isLate": false,
-              "collectionDelaySeconds": 722,
+              "collectionDelaySeconds": 1023,
+              "viewsStatus": null
+            },
+            "latest": {
+              "views": 8003.0,
+              "likes": 62.0,
+              "comments": 57.0,
+              "shares": 71.0,
+              "saves": 32.0,
+              "at": 1798543219176,
+              "viewsAt": 1798543243286,
+              "metricStatus": {},
+              "isLate": false,
+              "collectionDelaySeconds": 1023,
               "viewsStatus": null
             }
           },
@@ -6237,12 +6249,12 @@
           "planned_upload": null,
           "upload": "2026-12-22",
           "post_url": "https://www.instagram.com/reel/DhP4xgISn9r/",
-          "measured": "2026-12-24",
-          "views": 5111.0,
-          "likes": 23.0,
-          "comments": 43.0,
-          "shares": 3.0,
-          "saves": 5.0,
+          "measured": "2026-12-29",
+          "views": 6084.0,
+          "likes": 25.0,
+          "comments": 55.0,
+          "shares": 4.0,
+          "saves": 6.0,
           "windows": {
             "24h": {
               "views": 4755.0,
@@ -6270,19 +6282,31 @@
               "collectionDelaySeconds": 1069,
               "viewsStatus": null
             },
-            "7d": null,
-            "14d": null,
-            "latest": {
-              "views": 5111.0,
-              "likes": 23.0,
-              "comments": 43.0,
-              "shares": 3.0,
-              "saves": 5.0,
-              "at": 1798110920577,
-              "viewsAt": 1798110945101,
+            "7d": {
+              "views": 6084.0,
+              "likes": 25.0,
+              "comments": 55.0,
+              "shares": 4.0,
+              "saves": 6.0,
+              "at": 1798542919762,
+              "viewsAt": 1798542944681,
               "metricStatus": {},
               "isLate": false,
-              "collectionDelaySeconds": 1069,
+              "collectionDelaySeconds": 1068,
+              "viewsStatus": null
+            },
+            "14d": null,
+            "latest": {
+              "views": 6084.0,
+              "likes": 25.0,
+              "comments": 55.0,
+              "shares": 4.0,
+              "saves": 6.0,
+              "at": 1798542919762,
+              "viewsAt": 1798542944681,
+              "metricStatus": {},
+              "isLate": false,
+              "collectionDelaySeconds": 1068,
               "viewsStatus": null
             }
           },
@@ -14562,7 +14586,7 @@
       "source_state": "ok",
       "source_message": "",
       "source_at": "2026-12-29T14:42:34+09:00",
-      "fetched_at": "2026-12-29T11:29:17.704Z",
+      "fetched_at": "2026-12-29T11:45:17.658Z",
       "cost_basis": "marketing_source"
     },
     {
@@ -16091,6 +16115,6 @@
       "targets": {}
     }
   ],
-  "revision": "1394b5547f5cb51b",
-  "updated_at": "2026-12-29T20:29:15+09:00"
+  "revision": "fc126603b336c68e",
+  "updated_at": "2026-12-29T20:45:15+09:00"
 }
