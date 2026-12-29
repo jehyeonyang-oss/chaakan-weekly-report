@@ -6405,7 +6405,7 @@
           "free": false,
           "price": 400000.0,
           "fee_label": "40만",
-          "content_cost": null,
+          "content_cost": 412160.0,
           "avg": null,
           "exp_ss": null,
           "shoot": null,
@@ -6413,16 +6413,46 @@
           "planned_upload": null,
           "upload": "2026-12-22",
           "post_url": "https://www.instagram.com/reel/DhP2N_wSTSa/",
-          "measured": null,
-          "views": null,
-          "likes": null,
-          "comments": null,
-          "shares": null,
-          "saves": null,
-          "windows": {},
-          "revenue": null,
-          "purchases": null,
-          "revenue_window": null,
+          "measured": "2026-12-29",
+          "views": 8927.0,
+          "likes": 86.0,
+          "comments": 25.0,
+          "shares": 7.0,
+          "saves": 21.0,
+          "windows": {
+            "24h": null,
+            "48h": {
+              "views": 8927.0,
+              "likes": 86.0,
+              "comments": 25.0,
+              "shares": 7.0,
+              "saves": 21.0,
+              "at": 1798523125192,
+              "viewsAt": 1798523149858,
+              "metricStatus": {},
+              "isLate": true,
+              "collectionDelaySeconds": 414740,
+              "viewsStatus": null
+            },
+            "7d": null,
+            "14d": null,
+            "latest": {
+              "views": 8927.0,
+              "likes": 86.0,
+              "comments": 25.0,
+              "shares": 7.0,
+              "saves": 21.0,
+              "at": 1798523125192,
+              "viewsAt": 1798523149858,
+              "metricStatus": {},
+              "isLate": true,
+              "collectionDelaySeconds": 414740,
+              "viewsStatus": null
+            }
+          },
+          "revenue": 0,
+          "purchases": 0,
+          "revenue_window": "2026-12-22~2026-12-29",
           "source": "live"
         },
         {
@@ -15498,6 +15528,6 @@
       "targets": {}
     }
   ],
-  "revision": "f2f6849c833448ff",
-  "updated_at": "2026-12-29T15:09:16+09:00"
+  "revision": "01468b600fedc1e5",
+  "updated_at": "2026-12-29T15:15:16+09:00"
 }
