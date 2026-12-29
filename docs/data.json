@@ -2255,7 +2255,7 @@
           "planned_upload": null,
           "upload": "2026-11-14",
           "post_url": "https://www.instagram.com/p/DfuHSxBGIJ7/",
-          "measured": "2026-12-28",
+          "measured": "2026-12-29",
           "views": null,
           "likes": null,
           "comments": 2.0,
@@ -2269,7 +2269,7 @@
               "comments": 2.0,
               "shares": null,
               "saves": null,
-              "at": 1798447227616,
+              "at": 1798533646116,
               "viewsAt": null,
               "metricStatus": {},
               "isLate": false,
@@ -2308,7 +2308,7 @@
               "comments": 2.0,
               "shares": null,
               "saves": null,
-              "at": 1798447227616,
+              "at": 1798533646116,
               "viewsAt": null,
               "metricStatus": {},
               "isLate": false,
@@ -16007,6 +16007,6 @@
       "targets": {}
     }
   ],
-  "revision": "4f7aeeb0d59020cb",
-  "updated_at": "2026-12-29T17:45:15+09:00"
+  "revision": "2d9538e03c3d9847",
+  "updated_at": "2026-12-29T17:47:15+09:00"
 }
