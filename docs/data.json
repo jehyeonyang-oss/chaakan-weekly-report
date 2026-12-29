@@ -4629,12 +4629,12 @@
           "planned_upload": null,
           "upload": "2026-12-15",
           "post_url": "https://www.instagram.com/p/Dg9Woc7Ahfy/",
-          "measured": "2026-12-22",
-          "views": 29000.0,
-          "likes": 171.0,
-          "comments": 55.0,
-          "shares": 52.0,
-          "saves": 131.0,
+          "measured": "2026-12-29",
+          "views": 35000.0,
+          "likes": 183.0,
+          "comments": 57.0,
+          "shares": 61.0,
+          "saves": 136.0,
           "windows": {
             "24h": {
               "views": 10000.0,
@@ -4675,18 +4675,30 @@
               "collectionDelaySeconds": 213,
               "viewsStatus": null
             },
-            "14d": null,
-            "latest": {
-              "views": 29000.0,
-              "likes": 171.0,
-              "comments": 55.0,
-              "shares": 52.0,
-              "saves": 131.0,
-              "at": 1797920419067,
-              "viewsAt": 1797920458086,
+            "14d": {
+              "views": 35000.0,
+              "likes": 183.0,
+              "comments": 57.0,
+              "shares": 61.0,
+              "saves": 136.0,
+              "at": 1798525221028,
+              "viewsAt": 1798525261008,
               "metricStatus": {},
               "isLate": false,
-              "collectionDelaySeconds": 213,
+              "collectionDelaySeconds": 215,
+              "viewsStatus": null
+            },
+            "latest": {
+              "views": 35000.0,
+              "likes": 183.0,
+              "comments": 57.0,
+              "shares": 61.0,
+              "saves": 136.0,
+              "at": 1798525221028,
+              "viewsAt": 1798525261008,
+              "metricStatus": {},
+              "isLate": false,
+              "collectionDelaySeconds": 215,
               "viewsStatus": null
             }
           },
@@ -6470,7 +6482,7 @@
           "free": false,
           "price": null,
           "fee_label": "15만 (세전)",
-          "content_cost": null,
+          "content_cost": 162160.0,
           "avg": null,
           "exp_ss": null,
           "shoot": null,
@@ -6484,10 +6496,16 @@
           "comments": null,
           "shares": null,
           "saves": null,
-          "windows": {},
-          "revenue": null,
-          "purchases": null,
-          "revenue_window": null,
+          "windows": {
+            "24h": null,
+            "48h": null,
+            "7d": null,
+            "14d": null,
+            "latest": null
+          },
+          "revenue": 0,
+          "purchases": 0,
+          "revenue_window": "2026-12-22~2026-12-29",
           "source": "live"
         },
         {
@@ -6519,10 +6537,16 @@
           "comments": null,
           "shares": null,
           "saves": null,
-          "windows": {},
-          "revenue": null,
-          "purchases": null,
-          "revenue_window": null,
+          "windows": {
+            "24h": null,
+            "48h": null,
+            "7d": null,
+            "14d": null,
+            "latest": null
+          },
+          "revenue": 0,
+          "purchases": 0,
+          "revenue_window": "2026-12-23~2026-12-29",
           "source": "live"
         },
         {
@@ -6554,10 +6578,16 @@
           "comments": null,
           "shares": null,
           "saves": null,
-          "windows": {},
-          "revenue": null,
-          "purchases": null,
-          "revenue_window": null,
+          "windows": {
+            "24h": null,
+            "48h": null,
+            "7d": null,
+            "14d": null,
+            "latest": null
+          },
+          "revenue": 0,
+          "purchases": 0,
+          "revenue_window": "2026-12-24~2026-12-29",
           "source": "live"
         },
         {
@@ -6589,10 +6619,16 @@
           "comments": null,
           "shares": null,
           "saves": null,
-          "windows": {},
-          "revenue": null,
-          "purchases": null,
-          "revenue_window": null,
+          "windows": {
+            "24h": null,
+            "48h": null,
+            "7d": null,
+            "14d": null,
+            "latest": null
+          },
+          "revenue": 0,
+          "purchases": 0,
+          "revenue_window": "2026-12-24~2026-12-29",
           "source": "live"
         },
         {
@@ -15668,6 +15704,6 @@
       "targets": {}
     }
   ],
-  "revision": "41bf8d2755855bb9",
-  "updated_at": "2026-12-29T15:41:16+09:00"
+  "revision": "574791b0702500da",
+  "updated_at": "2026-12-29T15:47:16+09:00"
 }
