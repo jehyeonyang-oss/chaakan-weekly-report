@@ -6750,18 +6750,42 @@
           "planned_upload": null,
           "upload": "2026-12-22",
           "post_url": "https://www.instagram.com/reel/DhQILRDiy9F/",
-          "measured": null,
+          "measured": "2026-12-29",
           "views": null,
           "likes": null,
-          "comments": null,
-          "shares": null,
-          "saves": null,
+          "comments": 31.0,
+          "shares": 30.0,
+          "saves": 37.0,
           "windows": {
             "24h": null,
-            "48h": null,
+            "48h": {
+              "views": null,
+              "likes": null,
+              "comments": 31.0,
+              "shares": 30.0,
+              "saves": 37.0,
+              "at": 1798528819627,
+              "viewsAt": null,
+              "metricStatus": {},
+              "isLate": true,
+              "collectionDelaySeconds": 411019,
+              "viewsStatus": "reference_missing"
+            },
             "7d": null,
             "14d": null,
-            "latest": null
+            "latest": {
+              "views": null,
+              "likes": null,
+              "comments": 31.0,
+              "shares": 30.0,
+              "saves": 37.0,
+              "at": 1798528819627,
+              "viewsAt": null,
+              "metricStatus": {},
+              "isLate": true,
+              "collectionDelaySeconds": 411019,
+              "viewsStatus": "reference_missing"
+            }
           },
           "revenue": 24540,
           "purchases": 1,
@@ -6791,18 +6815,42 @@
           "planned_upload": null,
           "upload": "2026-12-23",
           "post_url": "https://www.instagram.com/reel/DhSj7jhOgCX/",
-          "measured": null,
+          "measured": "2026-12-29",
           "views": null,
           "likes": null,
-          "comments": null,
-          "shares": null,
-          "saves": null,
+          "comments": 37.0,
+          "shares": 54.0,
+          "saves": 19.0,
           "windows": {
             "24h": null,
-            "48h": null,
+            "48h": {
+              "views": null,
+              "likes": null,
+              "comments": 37.0,
+              "shares": 54.0,
+              "saves": 19.0,
+              "at": 1798528520425,
+              "viewsAt": null,
+              "metricStatus": {},
+              "isLate": true,
+              "collectionDelaySeconds": 329060,
+              "viewsStatus": "reference_missing"
+            },
             "7d": null,
             "14d": null,
-            "latest": null
+            "latest": {
+              "views": null,
+              "likes": null,
+              "comments": 37.0,
+              "shares": 54.0,
+              "saves": 19.0,
+              "at": 1798528520425,
+              "viewsAt": null,
+              "metricStatus": {},
+              "isLate": true,
+              "collectionDelaySeconds": 329060,
+              "viewsStatus": "reference_missing"
+            }
           },
           "revenue": 0,
           "purchases": 0,
@@ -14353,7 +14401,7 @@
       "source_state": "ok",
       "source_message": "",
       "source_at": "2026-12-29T14:42:34+09:00",
-      "fetched_at": "2026-12-29T07:29:18.436Z",
+      "fetched_at": "2026-12-29T07:45:18.180Z",
       "cost_basis": "marketing_source"
     },
     {
@@ -15882,6 +15930,6 @@
       "targets": {}
     }
   ],
-  "revision": "1bb766f5e8128012",
-  "updated_at": "2026-12-29T16:29:15+09:00"
+  "revision": "ef5c91756014ad7f",
+  "updated_at": "2026-12-29T16:45:15+09:00"
 }
