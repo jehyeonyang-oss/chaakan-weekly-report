@@ -5674,8 +5674,8 @@
           "planned_upload": null,
           "upload": "2026-12-16",
           "post_url": "https://www.instagram.com/reel/DhAzwnDMVv2/",
-          "measured": "2026-12-27",
-          "views": 1400.0,
+          "measured": "2026-12-30",
+          "views": 1424.0,
           "likes": null,
           "comments": null,
           "shares": null,
@@ -5708,18 +5708,30 @@
               "collectionDelaySeconds": 118,
               "viewsStatus": null
             },
-            "14d": null,
-            "latest": {
-              "views": 1400.0,
+            "14d": {
+              "views": 1424.0,
               "likes": null,
               "comments": null,
               "shares": null,
               "saves": null,
-              "at": 1798359178261,
-              "viewsAt": null,
+              "at": 1798640719788,
+              "viewsAt": 1798640774479,
               "metricStatus": {},
               "isLate": false,
-              "collectionDelaySeconds": null,
+              "collectionDelaySeconds": 119,
+              "viewsStatus": null
+            },
+            "latest": {
+              "views": 1424.0,
+              "likes": null,
+              "comments": null,
+              "shares": null,
+              "saves": null,
+              "at": 1798640719788,
+              "viewsAt": 1798640774479,
+              "metricStatus": {},
+              "isLate": false,
+              "collectionDelaySeconds": 119,
               "viewsStatus": null
             }
           },
@@ -14694,7 +14706,7 @@
       "source_state": "ok",
       "source_message": "",
       "source_at": "2026-12-30T09:14:16+09:00",
-      "fetched_at": "2026-12-30T14:29:18.722Z",
+      "fetched_at": "2026-12-30T14:45:18.374Z",
       "cost_basis": "marketing_source"
     },
     {
@@ -16223,6 +16235,6 @@
       "targets": {}
     }
   ],
-  "revision": "233392799550c86d",
-  "updated_at": "2026-12-30T23:29:15+09:00"
+  "revision": "81c45ff248cc9006",
+  "updated_at": "2026-12-30T23:45:15+09:00"
 }
