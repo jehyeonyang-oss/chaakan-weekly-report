@@ -5826,7 +5826,7 @@
           },
           "revenue": 37900,
           "purchases": 1,
-          "revenue_window": "2026-12-17~2026-12-30",
+          "revenue_window": "2026-12-17~2026-12-31",
           "source": "live"
         },
         {
@@ -6004,7 +6004,7 @@
           },
           "revenue": 0,
           "purchases": 0,
-          "revenue_window": "2026-12-17~2026-12-30",
+          "revenue_window": "2026-12-17~2026-12-31",
           "source": "live"
         },
         {
@@ -6093,7 +6093,7 @@
           },
           "revenue": 26920,
           "purchases": 1,
-          "revenue_window": "2026-12-17~2026-12-30",
+          "revenue_window": "2026-12-17~2026-12-31",
           "source": "live"
         },
         {
@@ -6182,7 +6182,7 @@
           },
           "revenue": 0,
           "purchases": 0,
-          "revenue_window": "2026-12-21~2026-12-30",
+          "revenue_window": "2026-12-21~2026-12-31",
           "source": "live"
         },
         {
@@ -6259,7 +6259,7 @@
           },
           "revenue": 0,
           "purchases": 0,
-          "revenue_window": "2026-12-20~2026-12-30",
+          "revenue_window": "2026-12-20~2026-12-31",
           "source": "live"
         },
         {
@@ -6348,7 +6348,7 @@
           },
           "revenue": 24540,
           "purchases": 1,
-          "revenue_window": "2026-12-22~2026-12-30",
+          "revenue_window": "2026-12-22~2026-12-31",
           "source": "live"
         },
         {
@@ -6437,7 +6437,7 @@
           },
           "revenue": 0,
           "purchases": 0,
-          "revenue_window": "2026-12-23~2026-12-30",
+          "revenue_window": "2026-12-23~2026-12-31",
           "source": "live"
         },
         {
@@ -6514,7 +6514,7 @@
           },
           "revenue": 0,
           "purchases": 0,
-          "revenue_window": "2026-12-28~2026-12-30",
+          "revenue_window": "2026-12-28~2026-12-31",
           "source": "live"
         },
         {
@@ -6579,7 +6579,7 @@
           },
           "revenue": 0,
           "purchases": 0,
-          "revenue_window": "2026-12-26~2026-12-30",
+          "revenue_window": "2026-12-26~2026-12-31",
           "source": "live"
         },
         {
@@ -6656,7 +6656,7 @@
           },
           "revenue": 0,
           "purchases": 0,
-          "revenue_window": "2026-12-22~2026-12-30",
+          "revenue_window": "2026-12-22~2026-12-31",
           "source": "live"
         },
         {
@@ -6733,7 +6733,7 @@
           },
           "revenue": 0,
           "purchases": 0,
-          "revenue_window": "2026-12-22~2026-12-30",
+          "revenue_window": "2026-12-22~2026-12-31",
           "source": "live"
         },
         {
@@ -6810,7 +6810,7 @@
           },
           "revenue": 0,
           "purchases": 0,
-          "revenue_window": "2026-12-23~2026-12-30",
+          "revenue_window": "2026-12-23~2026-12-31",
           "source": "live"
         },
         {
@@ -6875,7 +6875,7 @@
           },
           "revenue": 0,
           "purchases": 0,
-          "revenue_window": "2026-12-24~2026-12-30",
+          "revenue_window": "2026-12-24~2026-12-31",
           "source": "live"
         },
         {
@@ -6940,7 +6940,7 @@
           },
           "revenue": 0,
           "purchases": 0,
-          "revenue_window": "2026-12-24~2026-12-30",
+          "revenue_window": "2026-12-24~2026-12-31",
           "source": "live"
         },
         {
@@ -7017,7 +7017,7 @@
           },
           "revenue": 24540,
           "purchases": 1,
-          "revenue_window": "2026-12-22~2026-12-30",
+          "revenue_window": "2026-12-22~2026-12-31",
           "source": "live"
         },
         {
@@ -7094,7 +7094,7 @@
           },
           "revenue": 0,
           "purchases": 0,
-          "revenue_window": "2026-12-23~2026-12-30",
+          "revenue_window": "2026-12-23~2026-12-31",
           "source": "live"
         },
         {
@@ -7159,7 +7159,7 @@
           },
           "revenue": 26920,
           "purchases": 1,
-          "revenue_window": "2026-12-17~2026-12-30",
+          "revenue_window": "2026-12-17~2026-12-31",
           "source": "live"
         },
         {
@@ -14706,7 +14706,7 @@
       "source_state": "ok",
       "source_message": "",
       "source_at": "2026-12-30T09:14:16+09:00",
-      "fetched_at": "2026-12-30T15:01:18.479Z",
+      "fetched_at": "2026-12-30T15:17:19.189Z",
       "cost_basis": "marketing_source"
     },
     {
@@ -16235,6 +16235,6 @@
       "targets": {}
     }
   ],
-  "revision": "54df949a87f996d0",
-  "updated_at": "2026-12-31T00:01:16+09:00"
+  "revision": "65d773ad60a88820",
+  "updated_at": "2026-12-31T00:17:15+09:00"
 }
