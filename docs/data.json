@@ -16160,9 +16160,11 @@
         }
       ],
       "ads": [],
-      "targets": {}
+      "targets": {},
+      "source_state": "error",
+      "source_message": "해외시딩 시트 읽기 실패 · 마지막 정상 데이터를 표시합니다."
     }
   ],
-  "revision": "a8efb7bb75c028e2",
-  "updated_at": "2026-12-30T16:33:30+09:00"
+  "revision": "ae49f42848b75738",
+  "updated_at": "2026-12-30T16:43:50+09:00"
 }
