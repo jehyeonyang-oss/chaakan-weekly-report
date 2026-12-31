@@ -14730,7 +14730,7 @@
       "source_state": "ok",
       "source_message": "",
       "source_at": "2026-12-30T09:14:16+09:00",
-      "fetched_at": "2026-12-31T12:21:18.081Z",
+      "fetched_at": "2026-12-31T12:37:17.976Z",
       "cost_basis": "marketing_source"
     },
     {
@@ -16259,6 +16259,6 @@
       "targets": {}
     }
   ],
-  "revision": "9aa920d93c880a8b",
-  "updated_at": "2026-12-31T21:27:14+09:00"
+  "revision": "ebcf8ae75fd564c6",
+  "updated_at": "2026-12-31T21:37:15+09:00"
 }
