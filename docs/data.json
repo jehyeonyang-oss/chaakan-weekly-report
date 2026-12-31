@@ -6851,7 +6851,7 @@
           "stage": "⑦",
           "free": false,
           "price": null,
-          "fee_label": "미확인",
+          "fee_label": "25만 (세전)",
           "content_cost": null,
           "avg": null,
           "exp_ss": null,
@@ -7554,7 +7554,7 @@
       "targets": {},
       "store_ads": [],
       "source_url": "https://jehyeonyang-oss.github.io/chaakan-creator-guide/edit-status/",
-      "source_at": "2026-12-31T13:01:39.044813+00:00",
+      "source_at": "2026-12-31T13:11:39.367204+00:00",
       "source_state": "ok"
     },
     {
@@ -16271,6 +16271,6 @@
       "targets": {}
     }
   ],
-  "revision": "bbba906211afbf42",
-  "updated_at": "2026-12-31T22:09:15+09:00"
+  "revision": "e70fea1077806611",
+  "updated_at": "2026-12-31T22:15:15+09:00"
 }
