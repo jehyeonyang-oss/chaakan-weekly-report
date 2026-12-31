@@ -5953,11 +5953,11 @@
           "planned_upload": null,
           "upload": "2026-12-17",
           "post_url": "https://www.instagram.com/reel/DhDKR6Bij73/",
-          "measured": "2026-12-24",
-          "views": 3931.0,
+          "measured": "2026-12-31",
+          "views": 4369.0,
           "likes": null,
-          "comments": 27.0,
-          "shares": 12.0,
+          "comments": 31.0,
+          "shares": 13.0,
           "saves": 14.0,
           "windows": {
             "24h": {
@@ -5999,18 +5999,30 @@
               "collectionDelaySeconds": 83,
               "viewsStatus": null
             },
-            "14d": null,
-            "latest": {
-              "views": 3931.0,
+            "14d": {
+              "views": 4369.0,
               "likes": null,
-              "comments": 27.0,
-              "shares": 12.0,
+              "comments": 31.0,
+              "shares": 13.0,
               "saves": 14.0,
-              "at": 1798114820668,
-              "viewsAt": 1798114859782,
+              "at": 1798721418733,
+              "viewsAt": 1798721459891,
               "metricStatus": {},
               "isLate": false,
-              "collectionDelaySeconds": 83,
+              "collectionDelaySeconds": 1881,
+              "viewsStatus": null
+            },
+            "latest": {
+              "views": 4369.0,
+              "likes": null,
+              "comments": 31.0,
+              "shares": 13.0,
+              "saves": 14.0,
+              "at": 1798721418733,
+              "viewsAt": 1798721459891,
+              "metricStatus": {},
+              "isLate": false,
+              "collectionDelaySeconds": 1881,
               "viewsStatus": null
             }
           },
@@ -6852,7 +6864,7 @@
           "free": false,
           "price": null,
           "fee_label": "25만 (세전)",
-          "content_cost": null,
+          "content_cost": 256860.0,
           "avg": null,
           "exp_ss": null,
           "shoot": null,
@@ -6929,7 +6941,7 @@
           "free": false,
           "price": null,
           "fee_label": "10만 (세전)",
-          "content_cost": null,
+          "content_cost": 112160.0,
           "avg": null,
           "exp_ss": null,
           "shoot": null,
@@ -6994,7 +7006,7 @@
           "free": false,
           "price": null,
           "fee_label": "20만 (세전)",
-          "content_cost": 257476.0,
+          "content_cost": 207476.0,
           "avg": null,
           "exp_ss": null,
           "shoot": null,
@@ -7148,7 +7160,7 @@
           "free": false,
           "price": null,
           "fee_label": "28만 (세전)",
-          "content_cost": null,
+          "content_cost": 286860.0,
           "avg": null,
           "exp_ss": null,
           "shoot": null,
@@ -16271,6 +16283,6 @@
       "targets": {}
     }
   ],
-  "revision": "e70fea1077806611",
-  "updated_at": "2026-12-31T22:15:15+09:00"
+  "revision": "d687a982b7bc1486",
+  "updated_at": "2026-12-31T22:17:15+09:00"
 }
