@@ -4738,7 +4738,7 @@
           "saves": 193.0,
           "windows": {
             "24h": {
-              "views": 1220000.0,
+              "views": 13000.0,
               "likes": 179.0,
               "comments": 114.0,
               "shares": 79.0,
@@ -16307,6 +16307,6 @@
       "targets": {}
     }
   ],
-  "revision": "e51eb21315749d88",
-  "updated_at": "2027-01-01T00:33:15+09:00"
+  "revision": "3419e4a618c56a1f",
+  "updated_at": "2027-01-01T00:43:15+09:00"
 }
