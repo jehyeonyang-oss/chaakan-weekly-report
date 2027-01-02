@@ -6576,12 +6576,12 @@
           "planned_upload": null,
           "upload": "2026-12-26",
           "post_url": "https://www.instagram.com/reel/DhaJRXhhPWB/",
-          "measured": "2026-12-29",
-          "views": null,
-          "likes": 72.0,
+          "measured": "2027-01-02",
+          "views": 4019.0,
+          "likes": 74.0,
           "comments": 4.0,
-          "shares": 9.0,
-          "saves": 11.0,
+          "shares": 10.0,
+          "saves": 14.0,
           "windows": {
             "24h": null,
             "48h": {
@@ -6597,20 +6597,32 @@
               "collectionDelaySeconds": 21202,
               "viewsStatus": "done"
             },
-            "7d": null,
+            "7d": {
+              "views": 4019.0,
+              "likes": 74.0,
+              "comments": 4.0,
+              "shares": 10.0,
+              "saves": 14.0,
+              "at": 1798888519293,
+              "viewsAt": 1798888543401,
+              "metricStatus": {},
+              "isLate": false,
+              "collectionDelaySeconds": 2601,
+              "viewsStatus": null
+            },
             "14d": null,
             "latest": {
-              "views": null,
-              "likes": 72.0,
+              "views": 4019.0,
+              "likes": 74.0,
               "comments": 4.0,
-              "shares": 9.0,
-              "saves": 11.0,
-              "at": 1798475120035,
-              "viewsAt": 1798621413851,
+              "shares": 10.0,
+              "saves": 14.0,
+              "at": 1798888519293,
+              "viewsAt": 1798888543401,
               "metricStatus": {},
-              "isLate": true,
-              "collectionDelaySeconds": 21202,
-              "viewsStatus": "done"
+              "isLate": false,
+              "collectionDelaySeconds": 2601,
+              "viewsStatus": null
             }
           },
           "revenue": 0,
@@ -16307,6 +16319,6 @@
       "targets": {}
     }
   ],
-  "revision": "f3b363f3c04546a2",
-  "updated_at": "2027-01-02T20:33:15+09:00"
+  "revision": "c6c3737645fc5879",
+  "updated_at": "2027-01-02T20:43:15+09:00"
 }
