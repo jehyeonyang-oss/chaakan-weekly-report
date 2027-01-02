@@ -6244,12 +6244,12 @@
           "planned_upload": null,
           "upload": "2026-12-20",
           "post_url": "https://www.instagram.com/reel/DhImANTIXFO/",
-          "measured": "2026-12-27",
-          "views": 8244.0,
-          "likes": 60.0,
+          "measured": "2027-01-03",
+          "views": null,
+          "likes": 62.0,
           "comments": 31.0,
           "shares": 65.0,
-          "saves": 23.0,
+          "saves": 24.0,
           "windows": {
             "24h": null,
             "48h": {
@@ -6278,19 +6278,31 @@
               "collectionDelaySeconds": 280,
               "viewsStatus": null
             },
-            "14d": null,
-            "latest": {
-              "views": 8244.0,
-              "likes": 60.0,
+            "14d": {
+              "views": null,
+              "likes": 62.0,
               "comments": 31.0,
               "shares": 65.0,
-              "saves": 23.0,
-              "at": 1798297821323,
-              "viewsAt": 1798297862065,
+              "saves": 24.0,
+              "at": 1798902620963,
+              "viewsAt": null,
               "metricStatus": {},
               "isLate": false,
-              "collectionDelaySeconds": 280,
-              "viewsStatus": null
+              "collectionDelaySeconds": 279,
+              "viewsStatus": "target_not_verified_in_bounded_grid"
+            },
+            "latest": {
+              "views": null,
+              "likes": 62.0,
+              "comments": 31.0,
+              "shares": 65.0,
+              "saves": 24.0,
+              "at": 1798902620963,
+              "viewsAt": null,
+              "metricStatus": {},
+              "isLate": false,
+              "collectionDelaySeconds": 279,
+              "viewsStatus": "target_not_verified_in_bounded_grid"
             }
           },
           "revenue": 0,
@@ -16319,6 +16331,6 @@
       "targets": {}
     }
   ],
-  "revision": "28e405f06961667a",
-  "updated_at": "2027-01-03T00:33:16+09:00"
+  "revision": "c929eecd0499f351",
+  "updated_at": "2027-01-03T00:43:15+09:00"
 }
